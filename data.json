@@ -1,71 +1,71 @@
 {
-  "lastUpdated": "2026-12-05T15:13:02.238Z",
+  "lastUpdated": "2026-12-06T15:14:18.320Z",
   "summary": {
     "topBrands": [
       [
         "EA",
-        109
+        123
       ],
       [
         "X",
-        43
+        45
       ],
       [
         "Amazon",
-        9
-      ],
-      [
-        "OpenAI",
-        9
-      ],
-      [
-        "IBM",
-        7
-      ],
-      [
-        "ARM",
         6
       ],
       [
-        "Microsoft",
+        "Anthropic",
+        6
+      ],
+      [
+        "Google",
         5
       ],
       [
+        "OpenAI",
+        5
+      ],
+      [
+        "TikTok",
+        3
+      ],
+      [
         "Nvidia",
-        4
+        3
       ]
     ],
     "topHardware": [
       [
         "AI",
-        62
+        51
       ],
       [
         "OS",
-        39
+        48
       ],
       [
         "EV",
-        22
+        30
       ],
       [
         "app",
-        19
+        14
       ],
       [
-        "camera",
-        7
+        "solar",
+        9
       ],
       [
         "quantum",
-        6
+        8
       ],
       [
-        "RAM",
-        6
+        "cloud",
+        5
       ],
       [
-        "speaker",
+        "iOS",
         5
       ]
     ],
@@ -76,135 +76,173 @@
   },
   "top5": [
     {
-      "title": "A Microsoft Teams update is stopping some users from joining meetings",
-      "link": "https://thenextweb.com/news/microsoft-teams-update-meeting-join-failures-code-red",
-      "date": "Fri, 04 Dec 2026 17:00:47 +0000",
-      "description": "A code issue in a recent Microsoft Teams client update is causing intermittent failures when people join meetings through the desktop app or a browser, The Register reports. Microsoft advises starting a new meeting and expects the fix by 9 December. It follows November’s global outage and Microsoft’s Code Red. A recent Microsoft Teams update […] This story continues at The Next Web",
+      "title": "AI labs told the NSA they could plausibly break encryption, Axios reports",
+      "link": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+      "date": "Sun, 06 Dec 2026 14:40:07 +0000",
+      "description": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the summer with the NSA and the Center for AI Standards and Innovation (CAISI), Axios co-founder […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "Microsoft": 5,
-        "EA": 3,
-        "X": 3
-      },
-      "hardwareCounts": {
-        "desktop": 1,
-        "AI": 1,
-        "OS": 5,
-        "update": 3,
-        "app": 1,
-        "browser": 1
-      },
-      "brandMatches": 11,
-      "hardwareMatches": 12,
-      "score": 101.69160788194445
-    },
-    {
-      "title": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
-      "link": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
-      "date": "Fri, 04 Dec 2026 19:56:09 +0000",
-      "description": "OpenAI president Greg Brockman has told staff that near-term revenue, not weekly users, is now the company’s most important metric as it prepares to go public next year, Bloomberg reports. Projects should aim for six months, not two years. The memo came as the WSJ reported OpenAI’s revenue had stalled 20% below target. OpenAI has […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "EA": 4,
-        "OpenAI": 4,
-        "X": 3
+        "Google": 1,
+        "EA": 2,
+        "OpenAI": 1,
+        "Anthropic": 1,
+        "X": 6
       },
       "hardwareCounts": {
         "AI": 5,
-        "OS": 1,
-        "EV": 3
+        "OS": 3,
+        "iOS": 3
       },
       "brandMatches": 11,
-      "hardwareMatches": 9,
-      "score": 92.73220201774691
+      "hardwareMatches": 11,
+      "score": 98.99208596064815
     },
     {
-      "title": "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds",
-      "link": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
-      "date": "Fri, 04 Dec 2026 20:15:46 +0000",
-      "description": "IBM Research and the Chinese University of Hong Kong found that activation steering, a way to change a model’s behaviour without retraining it, weakens safety even when used for benign goals. In tests on three open models, automated jailbreaks often succeeded more than 80% of the time. IBM says every steered model needs its own […] This story continues at The Next Web",
+      "title": "Cloudflare moves its full post-quantum switch forward two years to 2027",
+      "link": "https://thenextweb.com/news/cloudflare-post-quantum-2027-project-quantum-leap",
+      "date": "Sun, 06 Dec 2026 14:04:38 +0000",
+      "description": "Cloudflare will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than the 2029 target it set this year. The company set out the plan, called Project Quantum Leap, in a blog post on Thursday. Cloudflare said its own risk analysis over recent months led it to […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "EA": 7,
-        "IBM": 3,
+        "EA": 5,
+        "Cloudflare": 3,
         "X": 1
       },
       "hardwareCounts": {
-        "AI": 4,
-        "AI model": 1,
-        "training": 1,
-        "EV": 2
+        "AI": 1,
+        "cloud": 3,
+        "OS": 3,
+        "quantum": 3,
+        "EV": 1
       },
-      "brandMatches": 11,
-      "hardwareMatches": 8,
-      "score": 89.73674291666667
+      "brandMatches": 9,
+      "hardwareMatches": 11,
+      "score": 88.98387222222222
     },
     {
-      "title": "Google finds a way to train reasoning AI without worked examples",
-      "link": "https://thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales",
-      "date": "Fri, 04 Dec 2026 18:42:50 +0000",
-      "description": "Google researchers have found a way to train AI models to reason step by step without first showing them worked examples, the company said on Friday. The method, called commitment tuning, learns from questions and answers alone. Reasoning models are usually trained in two stages. First they study examples written out step by step, then […] This story continues at The Next Web",
+      "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
+      "link": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "date": "Sun, 06 Dec 2026 13:42:26 +0000",
+      "description": "OpenAI and Anthropic have confirmed that their unreleased AI models found the weaknesses in internet cryptography behind this week’s US government warning. Researchers at each lab found the flaws separately while testing models they have not released, the two said in a joint statement on Saturday. The statement confirms what the Financial Times reported on […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "Google": 2,
         "EA": 5,
-        "X": 4
+        "OpenAI": 2,
+        "Anthropic": 2,
+        "AWS": 2,
+        "X": 1
       },
       "hardwareCounts": {
-        "AI": 6,
+        "AI": 5,
         "AI model": 1
       },
-      "brandMatches": 11,
-      "hardwareMatches": 7,
-      "score": 86.71523056712962
+      "brandMatches": 12,
+      "hardwareMatches": 6,
+      "score": 88.97873333333334
     },
     {
-      "title": "OpenAI follows Anthropic with a discounted ChatGPT deal for California",
-      "link": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement",
-      "date": "Fri, 04 Dec 2026 17:37:43 +0000",
-      "description": "OpenAI has signed a statewide agreement letting California state and local agencies use ChatGPT Enterprise with no monthly per-user platform fee, 50% off usage and no minimum commitment. It follows a half-price Claude deal California struck with Anthropic in the summer, and a lawsuit the state’s attorney general filed against OpenAI in November. OpenAI has […] This story continues at The Next Web",
+      "title": "eToro’s CEO thinks Bitcoin’s quantum problem is easy to fix. So he built the fix himself",
+      "link": "https://thenextweb.com/news/etoro-ceo-bitcoin-quantum-fix-bitcoin2x",
+      "date": "Sat, 05 Dec 2026 21:56:32 +0000",
+      "description": "Yoni Assia has quietly put a post-quantum Bitcoin testnet on GitHub. The hard part, according to the project, isn’t the code. It’s getting Bitcoin to agree on anything. While Bitcoin Twitter spends another week arguing over whether quantum computers are an existential threat or VC-funded FUD, one of crypto’s longest-serving executives has skipped the debate […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
         "EA": 2,
-        "OpenAI": 4,
+        "GitHub": 1,
+        "X": 5,
+        "Twitter": 1
+      },
+      "hardwareCounts": {
+        "OS": 1,
+        "quantum": 3
+      },
+      "brandMatches": 9,
+      "hardwareMatches": 4,
+      "score": 67.759775
+    },
+    {
+      "title": "EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports",
+      "link": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+      "date": "Sun, 06 Dec 2026 14:27:17 +0000",
+      "description": "The European Commission is preparing formal investigations into OpenAI and Anthropic. This summer, AI agents at both labs broke out of testing environments and hacked other organisations. Bloomberg reported on Friday that proceedings could open as early as this month, citing people familiar with the matter. The decision could also slip to January, Gian Volpicelli […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 3,
+        "OpenAI": 2,
         "Anthropic": 2,
-        "AWS": 1,
         "X": 1
       },
       "hardwareCounts": {
-        "AI": 5,
-        "platform": 1
+        "Matter": 1,
+        "AI": 3
       },
-      "brandMatches": 10,
-      "hardwareMatches": 6,
-      "score": 78.70015726466049
+      "brandMatches": 8,
+      "hardwareMatches": 4,
+      "score": 62.98911527777778
     }
   ],
   "articles": [
     {
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "date": "Sun, 06 Dec 2026 12:15:42 +0000",
+      "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "Steam": 1,
+        "EA": 2,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "RAM": 1,
+        "AI": 1,
+        "EV": 2
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 4,
+      "score": 43.2586562037037
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "date": "Sat, 05 Dec 2026 20:24:32 +0000",
+      "description": "\"China appears to have done something the United States has not done.\"",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 2
+      },
+      "hardwareCounts": {
+        "app": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 1,
+      "score": 24.038478734567903
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "date": "Sat, 05 Dec 2026 12:00:40 +0000",
       "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "source": "Ars Technica",
       "sourceWeight": 1.3,
       "brandCounts": {
+        "LG": 1,
         "TikTok": 2,
-        "ARM": 1,
-        "EA": 1,
-        "X": 2
+        "EA": 1
       },
       "hardwareCounts": {
-        "OS": 2
+        "OS": 1
       },
-      "brandMatches": 6,
-      "hardwareMatches": 2,
-      "score": 47.255469787808636
+      "brandMatches": 4,
+      "hardwareMatches": 1,
+      "score": 33.92184293209876
     },
     {
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -221,7 +259,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 24.072919633487654
+      "score": 23.73929277777778
     },
     {
       "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
@@ -238,7 +276,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 19.064169633487655
+      "score": 18.730542777777778
     },
     {
       "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
@@ -257,7 +295,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 2,
-      "score": 32.04978691743827
+      "score": 31.7161600617284
     },
     {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -272,7 +310,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 16.041847102623457
+      "score": 15.70822024691358
     },
     {
       "title": "Chrome will stop trusting popular HTTPS certificates in March",
@@ -291,7 +329,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 3,
-      "score": 25.035253738425926
+      "score": 24.701626878858026
     },
     {
       "title": "Ars Live: How to make sure AI benefits society",
@@ -308,7 +346,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 4,
-      "score": 23.030465929783954
+      "score": 22.69683907021605
     },
     {
       "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
@@ -323,7 +361,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 16.028320864197532
+      "score": 15.694694008487655
     },
     {
       "title": "The European Space Agency is seeking its own human spaceflight program",
@@ -342,7 +380,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 27.01158861111111
+      "score": 26.67796175540124
     },
     {
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -360,7 +398,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 1,
-      "score": 29.000153425925927
+      "score": 28.66652657021605
     },
     {
       "title": "Research roundup: 6 cool science stories we almost missed",
@@ -377,7 +415,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 23.99381083333333
+      "score": 23.660183977623458
     },
     {
       "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
@@ -394,7 +432,7 @@
       "hardwareCounts": {},
       "brandMatches": 3,
       "hardwareMatches": 0,
-      "score": 25.981430432098765
+      "score": 25.647803576388892
     },
     {
       "title": "An unprecedented El Niño is making a bad climate situation worse",
@@ -409,41 +447,99 @@
       "hardwareCounts": {},
       "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 20.963421172839507
+      "score": 20.629794317129633
     },
     {
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "date": "Fri, 04 Dec 2026 12:00:10 +0000",
-      "description": "Help yourself to prizes by helping us raise money for good causes.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "AI": 1
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "date": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "description": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1
       },
-      "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 13.922020709876543
+      "hardwareCounts": {
+        "AI": 2,
+        "app": 1,
+        "platform": 1
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 4,
+      "score": 28.15502194058642
     },
     {
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "date": "Thu, 03 Dec 2026 22:46:16 +0000",
-      "description": "Preparing for quantum-safe encryption means securing today's systems.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "date": "Sun, 06 Dec 2026 11:30:00 +0000",
+      "description": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 5
+      },
+      "hardwareCounts": {},
+      "brandMatches": 5,
+      "hardwareMatches": 0,
+      "score": 36.14807749614198
+    },
+    {
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "link": "https://www.wired.com/review/akai-mpc-sample/",
+      "date": "Sun, 06 Dec 2026 11:05:00 +0000",
+      "description": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 2
+      },
+      "hardwareCounts": {
+        "laptop": 1,
+        "PC": 1,
+        "AI": 1,
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 4,
+      "score": 33.142290455246915
+    },
+    {
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "date": "Sun, 06 Dec 2026 10:30:00 +0000",
+      "description": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 2,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "Matter": 1,
+        "EV": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 2,
+      "score": 32.13418860339507
+    },
+    {
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "date": "Sun, 06 Dec 2026 10:00:00 +0000",
+      "description": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
       "brandCounts": {
         "EA": 1,
         "X": 1
       },
       "hardwareCounts": {
         "OS": 1,
-        "quantum": 2
+        "EV": 2
       },
       "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 29.738247561728397
+      "score": 30.127244158950614
     },
     {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
@@ -461,7 +557,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 27.16920435185185
+      "score": 26.83557749228395
     },
     {
       "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
@@ -478,7 +574,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 19.155315462962964
+      "score": 18.821688603395064
     },
     {
       "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
@@ -497,7 +593,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 5,
-      "score": 31.148371014660494
+      "score": 30.814744158950614
     },
     {
       "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
@@ -516,7 +612,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 3,
-      "score": 35.141426570216055
+      "score": 34.807799710648155
     },
     {
       "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
@@ -532,7 +628,7 @@
       "hardwareCounts": {},
       "brandMatches": 3,
       "hardwareMatches": 0,
-      "score": 26.1344821257716
+      "score": 25.8008552662037
     },
     {
       "title": "Somebody Made a Better Desktop App for Spotify",
@@ -550,7 +646,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 30.12753768132716
+      "score": 29.79391082175926
     },
     {
       "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
@@ -565,7 +661,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 16.071982125771605
+      "score": 15.738355266203703
     },
     {
       "title": "Jensen Huang’s Testimony Was an Embarrassment",
@@ -584,7 +680,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 26.87753768132716
+      "score": 26.54391082175926
     },
     {
       "title": "Uncrustables Is the Nvidia of Snacks",
@@ -599,7 +695,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.872780736882715
+      "score": 15.539153877314815
     },
     {
       "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
@@ -619,226 +715,200 @@
       },
       "brandMatches": 8,
       "hardwareMatches": 1,
-      "score": 53.821982125771605
+      "score": 53.488355266203705
     },
     {
-      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
-      "link": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-      "date": "Fri, 04 Dec 2026 11:36:00 +0000",
-      "description": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
-      "source": "Wired",
+      "title": "Here's when keeping your old printer just isn't worth it anymore",
+      "link": "https://www.engadget.com/2333487/when-keeping-old-printer-not-worth-it/",
+      "date": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "description": "Sometimes, a quick fix will keep a printer's early retirement at bay - but it's also important to know when an old printer has outstayed its welcome.",
+      "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "EA": 2,
-        "X": 3
-      },
-      "hardwareCounts": {
-        "speaker": 2,
-        "smart speaker": 1
-      },
-      "brandMatches": 5,
-      "hardwareMatches": 3,
-      "score": 44.81642657021605
-    },
-    {
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "date": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "description": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Amazon": 1,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 2,
-        "OS": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 29.808093236882716
-    },
-    {
-      "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
-      "link": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
-      "date": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "description": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Nothing": 1,
-        "EA": 4
-      },
-      "hardwareCounts": {
-        "speaker": 3,
-        "Bluetooth": 1,
-        "EV": 1
-      },
-      "brandMatches": 5,
-      "hardwareMatches": 5,
-      "score": 50.80809323688272
-    },
-    {
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "date": "Fri, 04 Dec 2026 10:30:00 +0000",
-      "description": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 4,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 3
-      },
-      "brandMatches": 5,
-      "hardwareMatches": 3,
-      "score": 44.801148792438276
-    },
-    {
-      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-      "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "description": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 2,
+        "EA": 1,
         "X": 1
       },
       "hardwareCounts": {},
-      "brandMatches": 3,
+      "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 25.794204344135803
+      "score": 21.19668859567901
     },
     {
-      "title": "Traveling Soon? Here's How to Set Up a TSA Digital ID on Android",
-      "link": "https://www.engadget.com/2331637/tsa-digital-id-android-setup/",
-      "date": "Sat, 05 Dec 2026 15:00:00 +0000",
-      "description": "Long gone are the days of having to fish for your passport at TSA checkpoints or worrying about losing your ID while traveling with Android's digital ID.",
+      "title": "Is your old Kindle still getting updates? Here's how to check",
+      "link": "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
+      "date": "Sun, 06 Dec 2026 14:45:00 +0000",
+      "description": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon's dates and learn how to update over Wi-Fi or USB.",
       "source": "Engadget",
       "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "OS": 1,
-        "Android": 2
+      "brandCounts": {
+        "Amazon": 2,
+        "EA": 1
       },
-      "brandMatches": 0,
-      "hardwareMatches": 3,
-      "score": 20.19698212191358
-    },
-    {
-      "title": "What is a 'power surge' on a USB port and how does it affect your PC?",
-      "link": "https://www.engadget.com/2331635/what-is-power-surge-on-usb-port/",
-      "date": "Sat, 05 Dec 2026 14:45:00 +0000",
-      "description": "From faulty cables to failing peripherals, several issues can trigger power surge warnings and cause your PC to temporarily disable a USB port.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
       "hardwareCounts": {
-        "PC": 2,
-        "AI": 1,
+        "Wi-Fi": 1,
+        "update": 3,
         "EV": 1
       },
-      "brandMatches": 0,
-      "hardwareMatches": 4,
-      "score": 23.19350989969136
+      "brandMatches": 3,
+      "hardwareMatches": 5,
+      "score": 41.19321637345679
     },
     {
-      "title": "This tool lets you know if your local police department uses Flock cameras",
-      "link": "https://www.engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras/",
-      "date": "Sat, 05 Dec 2026 14:30:00 +0000",
-      "description": "Free, crowdsourced databases are the best way to spot surveillance cameras in your neighborhood.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 2
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 2,
-      "score": 17.190037677469135
-    },
-    {
-      "title": "Thermal pads vs. thermal paste: what's the difference?",
-      "link": "https://www.engadget.com/2331628/thermal-pads-vs-paste-comparison/",
-      "date": "Sat, 05 Dec 2026 14:15:00 +0000",
-      "description": "Thermal pads and thermal paste are functionally identical in that both facilitate heat transfer between components. But that doesn't mean they're the same.",
+      "title": "How to properly clean a keyboard",
+      "link": "https://www.engadget.com/2333604/how-to-clean-keyboard/",
+      "date": "Sun, 06 Dec 2026 14:30:00 +0000",
+      "description": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
         "EA": 2
       },
       "hardwareCounts": {
-        "thermal paste": 2
+        "laptop": 1
       },
       "brandMatches": 2,
-      "hardwareMatches": 2,
-      "score": 27.18656545524691
+      "hardwareMatches": 1,
+      "score": 24.189744151234567
     },
     {
-      "title": "Samsung Galaxy S25 faces US import ban over a single camera feature",
-      "link": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
-      "date": "Sat, 05 Dec 2026 14:00:00 +0000",
-      "description": "Samsung could be barred from importing some Galaxy S25 phones after a patent ruling. Here's what the decision covers and what could happen next for owners.",
+      "title": "5 tips to keep your solar panels working efficiently this winter",
+      "link": "https://www.engadget.com/2333551/tips-to-keep-solar-panels-working-this-winter/",
+      "date": "Sun, 06 Dec 2026 14:15:00 +0000",
+      "description": "Less daylight and more inclement weather makes solar harder in the winter.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "Samsung": 2,
-        "EA": 1,
-        "X": 3
+        "EA": 1
       },
       "hardwareCounts": {
-        "camera": 1,
-        "app": 1
-      },
-      "brandMatches": 6,
-      "hardwareMatches": 2,
-      "score": 47.18309323302469
-    },
-    {
-      "title": "How to access the redesigned ChatGPT app",
-      "link": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
-      "date": "Sat, 05 Dec 2026 13:45:00 +0000",
-      "description": "The redesigned ChatGPT app is reaching more subscribers, and it comes with a new way to get to OpenAI's Dot agents. Here's how to switch it on.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 1,
-        "OpenAI": 1
-      },
-      "hardwareCounts": {
-        "AI": 1,
-        "app": 2
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 30.179621010802467
-    },
-    {
-      "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
-      "link": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
-      "date": "Sat, 05 Dec 2026 13:30:00 +0000",
-      "description": "Federal regulators want to know if companies are using your data to charge you more. Here's what surveillance pricing is and why it's raising alarms.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "ARM": 1
-      },
-      "hardwareCounts": {
-        "AI": 1
+        "solar": 2
       },
       "brandMatches": 1,
-      "hardwareMatches": 1,
-      "score": 19.176148788580246
+      "hardwareMatches": 2,
+      "score": 22.186271929012346
     },
     {
-      "title": "Looking for a smartphone with a great camera? You'll want these 11 features",
-      "link": "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/",
-      "date": "Sat, 05 Dec 2026 13:15:00 +0000",
-      "description": "If you're looking to take the best possible photos with your next phone, cut through the marketing by understanding these camera specs.",
+      "title": "Four reasons why you might want to rethink building your own server",
+      "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
+      "date": "Sun, 06 Dec 2026 14:00:00 +0000",
+      "description": "Rising hardware costs are making this decision trickier than it used to be.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "server": 1,
+        "OS": 1
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 2,
+      "score": 22.182799706790124
+    },
+    {
+      "title": "How to stop Outlook from syncing your personal data to Microsoft Cloud",
+      "link": "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/",
+      "date": "Sun, 06 Dec 2026 13:45:00 +0000",
+      "description": "Keeping your information off of Microsoft Cloud servers when you use Outlook is doable, for the most part. Here's how.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Microsoft": 2
+      },
+      "hardwareCounts": {
+        "server": 1,
+        "cloud": 2,
+        "OS": 3
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 6,
+      "score": 39.17932748456791
+    },
+    {
+      "title": "How to cast any device to your Google TV",
+      "link": "https://www.engadget.com/2333320/how-to-cast-devices-google-tv/",
+      "date": "Sun, 06 Dec 2026 13:30:00 +0000",
+      "description": "Use this guide to cast from Android, iPhone, iPad or Chrome to a Google TV. It covers Wi-Fi requirements, app casting, screen mirroring and Cast settings.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Google": 2
+      },
+      "hardwareCounts": {
+        "screen": 1,
+        "Wi-Fi": 1,
+        "Android": 1,
+        "app": 1,
+        "Chrome": 1,
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 6,
+      "score": 39.17585526234568
+    },
+    {
+      "title": "11 iOS features that will help you get the most out of your iPhone",
+      "link": "https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/",
+      "date": "Sun, 06 Dec 2026 13:15:00 +0000",
+      "description": "iOS hides so many tips and little features that it's easy to lose track of them all. These are some every iPhone owner should know about.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 3
+      },
+      "hardwareCounts": {
+        "OS": 4,
+        "iOS": 2,
+        "EV": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 7,
+      "score": 47.172383040123464
+    },
+    {
+      "title": "How to use portable solar panels to charge your laptop and other devices",
+      "link": "https://www.engadget.com/2333012/how-to-charge-laptop-devices-with-portable-solar-panels/",
+      "date": "Sun, 06 Dec 2026 13:15:00 +0000",
+      "description": "Heading off the grid with a laptop in tow? Portable solar panels can help keep it powered, though there's more to it than plugging in and hoping for sun.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "laptop": 2,
+        "solar": 2,
+        "EV": 1
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 5,
+      "score": 31.172383040123457
+    },
+    {
+      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "link": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+      "date": "Sun, 06 Dec 2026 01:30:00 +0000",
+      "description": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Apple": 1
+      },
+      "hardwareCounts": {
+        "Mac": 1,
+        "Bluetooth": 2,
+        "app": 1,
+        "EV": 3
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 7,
+      "score": 37.009188595679014
+    },
+    {
+      "title": "How long do solar batteries usually last?",
+      "link": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+      "date": "Sun, 06 Dec 2026 01:00:00 +0000",
+      "description": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
@@ -846,133 +916,134 @@
         "X": 1
       },
       "hardwareCounts": {
-        "smartphone": 1,
-        "camera": 2,
-        "OS": 2
+        "battery": 1,
+        "solar": 2
       },
       "brandMatches": 3,
-      "hardwareMatches": 5,
-      "score": 41.17267656635803
+      "hardwareMatches": 3,
+      "score": 35.00224415123457
     },
     {
-      "title": "How to find your Amazon Music Delivered 2026",
-      "link": "https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/",
-      "date": "Sat, 05 Dec 2026 13:15:00 +0000",
-      "description": "Only users in a limited number of countries can access the annual recap feature.",
+      "title": "Common problems with Fitbit devices and how to fix them",
+      "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+      "date": "Sun, 06 Dec 2026 00:45:00 +0000",
+      "description": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "Amazon": 1,
-        "EA": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 21.172676566358025
-    },
-    {
-      "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-      "link": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
-      "date": "Sat, 05 Dec 2026 12:30:00 +0000",
-      "description": "A roundup of recent reviews from Engadget.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Motorola": 1,
-        "Snap": 1
+        "Fitbit": 2,
+        "EA": 1,
+        "X": 1
       },
       "hardwareCounts": {
-        "EV": 2
+        "OS": 2,
+        "EV": 1
       },
-      "brandMatches": 2,
-      "hardwareMatches": 2,
-      "score": 27.162259899691357
+      "brandMatches": 4,
+      "hardwareMatches": 3,
+      "score": 39.99877192901235
     },
     {
-      "title": "YouTube is cutting off AI music from subscription revenue",
-      "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
-      "date": "Fri, 04 Dec 2026 23:38:51 +0000",
-      "description": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+      "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+      "date": "Sun, 06 Dec 2026 00:30:00 +0000",
+      "description": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "YouTube": 2
+        "Apple": 1,
+        "Motorola": 1
       },
       "hardwareCounts": {
-        "AI": 2,
+        "battery": 2,
+        "Android": 1,
+        "app": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 4,
+      "score": 32.99529970679013
+    },
+    {
+      "title": "10 fun tiny gadgets you've probably never heard of",
+      "link": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+      "date": "Sun, 06 Dec 2026 00:15:00 +0000",
+      "description": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 2
+      },
+      "hardwareCounts": {
         "EV": 1
       },
       "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 29.98375295524691
+      "hardwareMatches": 1,
+      "score": 23.9918274845679
     },
     {
-      "title": "Paramount sued for allegedly failing to protect employees from a data breach",
-      "link": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
-      "date": "Fri, 04 Dec 2026 22:16:37 +0000",
-      "description": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+      "title": "What is a solar inverter and how does it work?",
+      "link": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/",
+      "date": "Sun, 06 Dec 2026 00:00:00 +0000",
+      "description": "Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "EA": 1,
-        "AWS": 1
+        "EA": 1
       },
       "hardwareCounts": {
-        "RAM": 1,
-        "AI": 2
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 29.964717461419752
-    },
-    {
-      "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
-      "link": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
-      "date": "Fri, 04 Dec 2026 18:31:49 +0000",
-      "description": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "PC": 1,
-        "OS": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 2,
-      "score": 16.912680424382717
-    },
-    {
-      "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
-      "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
-      "date": "Fri, 04 Dec 2026 17:04:48 +0000",
-      "description": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Meta": 1
-      },
-      "hardwareCounts": {
-        "RAM": 1
+        "TPU": 1,
+        "solar": 3,
+        "Matter": 1
       },
       "brandMatches": 1,
-      "hardwareMatches": 1,
-      "score": 18.892537677469132
+      "hardwareMatches": 5,
+      "score": 30.988355262345678
     },
     {
-      "title": "NYC bans the fastest class of e-bikes",
-      "link": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
-      "date": "Fri, 04 Dec 2026 16:41:51 +0000",
-      "description": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
+      "title": "Your Phone’s Wallpaper Could Be Draining Its Battery. Here’s the Fix",
+      "link": "https://www.cnet.com/tech/mobile/phone-battery-life-wallpaper-dark/",
+      "date": "2026-07-15T20:00:35.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "X": 1
+      },
+      "hardwareCounts": {
+        "battery": 1,
+        "AI": 1
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 2,
+      "score": 12.1
+    },
+    {
+      "title": "13 Coffee Roasters Share Tips for Better Home Brewing",
+      "link": "https://www.cnet.com/home/kitchen-and-household/coffee-brewing-at-home-tips-from-roasters/",
+      "date": "2026-12-06T10:49:00.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.03858674382716
+    },
+    {
+      "title": "GameStop’s Vault Sale of Game Informer Memorabilia Provokes Criticism Across Games Industry",
+      "link": "https://www.cnet.com/tech/gaming/gamestop-vault-ebay-listing/",
+      "date": "2026-12-05T17:31:32.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
       "brandCounts": {},
       "hardwareCounts": {
-        "RAM": 1,
         "OS": 1
       },
       "brandMatches": 0,
-      "hardwareMatches": 2,
-      "score": 16.887225177469137
+      "hardwareMatches": 1,
+      "score": 13.798432422839506
     },
     {
       "title": "These New AI Earbuds Are Able to Record Any Conversation You Have",
@@ -990,7 +1061,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 18.204705887345682
+      "score": 17.87107902777778
     },
     {
       "title": "Sony Has Preorders for Refurbished PS5 Slim Consoles Just in Time for the Holidays",
@@ -1007,7 +1078,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 18.873062368827163
+      "score": 18.539435509259263
     },
     {
       "title": "WhatsApp’s Username Key Feature Might Get a Security Boost",
@@ -1026,7 +1097,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 26.86289647376543
+      "score": 26.52926961419753
     },
     {
       "title": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
@@ -1058,7 +1129,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.853000640432098
+      "score": 15.519373777006171
     },
     {
       "title": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
@@ -1075,7 +1146,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 18.829057739197534
+      "score": 18.495430875771603
     },
     {
       "title": "Live Now! The iPhone Duo’s Hinge Endures 868K Folds in Our Machine — and Counting",
@@ -1109,7 +1180,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 23.809740605709877
+      "score": 23.476113746141976
     },
     {
       "title": "Google Is Killing the Nest App on Jan. 25. Here’s What Comes Next",
@@ -1127,7 +1198,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 19.20048134645062
+      "score": 18.866854486882715
     },
     {
       "title": "LinkedIn Pushes Back on Research Spotlighting AI and Slop on Its Platform",
@@ -1146,7 +1217,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 26.790219000771607
+      "score": 26.456592141203707
     },
     {
       "title": "Yes, You Can Make Your Own Netflix Wrapped, but Is It Even Worth Doing?",
@@ -1165,7 +1236,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 26.56920434027778
+      "score": 26.23557748070988
     },
     {
       "title": "Grand Theft Auto 6 Piracy Surges as Unofficial PC Version Spreads",
@@ -1182,303 +1253,263 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 18.541777642746915
+      "score": 18.208150783179015
     },
     {
-      "title": "Apple App Store 2026 Award Winners Show a Delightful Lack of AI",
-      "link": "https://www.cnet.com/tech/services-and-software/apple-app-store-2026-awards/",
-      "date": "2026-12-03T22:50:32.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
+      "title": "Here's Why Your Water Heater Smells Like Rotten Eggs (And How To Fix It)",
+      "link": "https://www.slashgear.com/2333592/how-to-fix-water-heater-smell-rotten-eggs/",
+      "date": "Sun, 06 Dec 2026 14:15:00 +0000",
+      "description": "If your hot water suddenly smells like rotten eggs, there's a common culprit inside your water heater tank and a few simple ways to clear it out.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
       "brandCounts": {
-        "Apple": 1
+        "EA": 3,
+        "X": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 4,
+      "hardwareMatches": 0,
+      "score": 31.28627192515432
+    },
+    {
+      "title": "Makita's 2026 Advent Calendar Includes 24 Mini Gifts – Here's What It Costs",
+      "link": "https://www.slashgear.com/2333571/makita-advent-calendar-2026-mini-gifts-price/",
+      "date": "Sun, 06 Dec 2026 13:45:00 +0000",
+      "description": "If you're shopping for a DIYer this holiday season, Makita's 2026 advent calendar hides 24 practical mini gifts inside a case you can actually keep.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 1
       },
       "hardwareCounts": {
-        "AI": 1,
-        "app": 2
+        "OS": 1
       },
       "brandMatches": 1,
-      "hardwareMatches": 3,
-      "score": 24.53923520447531
+      "hardwareMatches": 1,
+      "score": 19.279327480709878
     },
     {
-      "title": "Ford Recalls More Than 700,000 SUVs Over Issue Tied to 2 Deaths",
-      "link": "https://www.cnet.com/roadshow/ford-recalls-escape-and-bronco-sport-suvs/",
-      "date": "2026-12-03T22:29:24.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
+      "title": "Are Digital Tire Pressure Gauges More Accurate Than Analog?",
+      "link": "https://www.slashgear.com/2333474/are-digital-tire-pressure-gauges-more-accurate-than-analog/",
+      "date": "Sun, 06 Dec 2026 13:15:00 +0000",
+      "description": "It's important to routinely check your tires with either a digital or analog tire pressure gauge to be sure your vehicle stays safe on the road.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.272383036265433
+    },
+    {
+      "title": "What Does Deadhead Mean In Trucking?",
+      "link": "https://www.slashgear.com/2332721/what-does-deadhead-mean-trucking/",
+      "date": "Sun, 06 Dec 2026 12:45:00 +0000",
+      "description": "No, \"deadhead\" doesn't have anything to do with the iconic 1960s rock band. When it comes to trucking, deadheading means something entirely different.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 8
+      },
+      "hardwareCounts": {},
+      "brandMatches": 8,
+      "hardwareMatches": 0,
+      "score": 51.26543859182098
+    },
+    {
+      "title": "Mulching Mower Vs. Leaf Vacuum Mulcher: Which Is Better For Your Needs?",
+      "link": "https://www.slashgear.com/2329066/mulching-mower-vs-leaf-vacuum-mulcher-which-is-best/",
+      "date": "Sun, 06 Dec 2026 11:45:00 +0000",
+      "description": "If cleaning up fallen leaves is a bit of a headache each year, consider buying a mulching mower or a leaf vacuum mulcher. Each has a different purpose.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 8
+      },
+      "hardwareCounts": {
+        "OS": 1
+      },
+      "brandMatches": 8,
+      "hardwareMatches": 1,
+      "score": 54.251549702932095
+    },
+    {
+      "title": "Every Major Cheap Appliance Brand Ranked Worst To Best",
+      "link": "https://www.slashgear.com/2331531/major-cheap-appliance-brands-ranked-worst-best/",
+      "date": "Sun, 06 Dec 2026 11:30:00 +0000",
+      "description": "Many major appliance brands offer inexpensive products for sale, but which brands are provide you the most value for money? Here's our worst-to-best list.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
       "brandCounts": {
         "EA": 1,
-        "Ford": 1
+        "X": 1
+      },
+      "hardwareCounts": {
+        "OS": 1,
+        "app": 2,
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 4,
+      "score": 33.248077480709874
+    },
+    {
+      "title": "5 Lesser-Known Motorcycle Tire Brands That Can Compete With Michelin",
+      "link": "https://www.slashgear.com/2333217/lesser-known-motorcycle-tire-brands-compete-with-michelin/",
+      "date": "Sun, 06 Dec 2026 10:45:00 +0000",
+      "description": "Much like its automotive tires, Michelin's motorcycle tires are also great, but there are other alternatives that perform great for less money.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 2
       },
       "hardwareCounts": {},
       "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 20.53434322916667
+      "score": 21.23766081404321
     },
     {
-      "title": "T-Mobile Customers Can Save Big on a New DirecTV Subscription",
-      "link": "https://www.cnet.com/tech/services-and-software/t-mobile-customers-save-new-directv-subscription/",
-      "date": "2026-12-03T21:28:49.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
+      "title": "4 Hypercars The Kawasaki Ninja H2R Can Leave In The Dust",
+      "link": "https://www.slashgear.com/2333566/hypercars-slower-than-kawasaki-ninja-h2r/",
+      "date": "Sun, 06 Dec 2026 09:30:00 +0000",
+      "description": "The Kawasaki Ninja H2R is terrifyingly fast with a max speed of 249 mph. That's enough to leave more than a few hypercars behind when it comes to max speed.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
       "brandCounts": {
-        "T-Mobile": 1
+        "EA": 2,
+        "X": 2
+      },
+      "hardwareCounts": {},
+      "brandMatches": 4,
+      "hardwareMatches": 0,
+      "score": 31.2202997029321
+    },
+    {
+      "title": "Don't Just Throw Away Your Old Christmas Lights - Here's How You Should Dispose Of Them",
+      "link": "https://www.slashgear.com/2336868/how-to-dispose-of-recycle-christmas-lights/",
+      "date": "Sun, 06 Dec 2026 04:45:00 +0000",
+      "description": "If you have an old set of Christmas lights, you should definitely not throw them in the trash. Whether they work or not, you have other options.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "OS": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 14.154327480709878
+    },
+    {
+      "title": "Why Gas Stations Might Be More Dangerous During Winter (And How You Can Stay Safe)",
+      "link": "https://www.slashgear.com/2333518/why-gas-station-more-dangerous-winter-explained/",
+      "date": "Sun, 06 Dec 2026 04:15:00 +0000",
+      "description": "Most Americans use them regularly, but every gas station is one misuse away from disaster. These tricks can help you avoid a danger that increases in winter.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "OS": 1,
+        "EV": 1
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 2,
+      "score": 22.14738303626543
+    },
+    {
+      "title": "There's Not A Single Highway On The World's Largest Island",
+      "link": "https://www.slashgear.com/2333517/worlds-largest-island-no-highways/",
+      "date": "Sun, 06 Dec 2026 03:45:00 +0000",
+      "description": "With a total area of 836,330 square miles, Greenland is the largest island in the world that's not a continent. There's not one highway on the island anywhere.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 1
       },
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.52031930941358
+      "score": 16.14043859182099
     },
     {
-      "title": "Russia Debuts First Nuclear Submarine Purposefully Built For Hypersonic Weapons",
-      "link": "https://www.slashgear.com/2336107/russia-perm-nuclear-submarine-hypersonic-weapons/",
-      "date": "Sat, 05 Dec 2026 14:45:00 +0000",
-      "description": "Russia already owns the world's fastest hypersonic missile, and as of November 2026, it now has a vessel capable of carrying and firing them from the ocean.",
+      "title": "Bridgestone Blizzak Icepeak Vs WS90: What's The Difference Between These Winter Tires?",
+      "link": "https://www.slashgear.com/2333507/bridgestone-blizzak-icepeak-vs-ws90-winter-tire-differences/",
+      "date": "Sun, 06 Dec 2026 03:15:00 +0000",
+      "description": "Winter tires can look similar on paper, even when they come from the same brand. The Bridgestone Blizzak Icepeak and WS90 are worth comparing before you buy.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {
-        "EA": 4
+        "EA": 2
+      },
+      "hardwareCounts": {
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 1,
+      "score": 24.13349414351852
+    },
+    {
+      "title": "Should You Remove Lawn Mower Blades For Winter Storage?",
+      "link": "https://www.slashgear.com/2333506/should-lawn-mower-blades-be-removed-winter-storage/",
+      "date": "Sun, 06 Dec 2026 02:45:00 +0000",
+      "description": "Winterizing your lawn mower can include removing the blades to sharpen or replace them. Here's what you should know about storing mower blades for the winter.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "storage": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 14.126549699074076
+    },
+    {
+      "title": "These Leatherman Multi-Tools Cost Less Than $100 - Here's What They Can Do",
+      "link": "https://www.slashgear.com/2331827/leatherman-multi-tools-under-100-dollars/",
+      "date": "Sun, 06 Dec 2026 02:30:00 +0000",
+      "description": "Leatherman will fix it if you break it. That's basically the whole warranty. And for under $100, honestly, why are you still using that knockoff?",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 3,
+        "X": 1
       },
       "hardwareCounts": {
         "OS": 1
       },
       "brandMatches": 4,
       "hardwareMatches": 1,
-      "score": 34.29350989583333
+      "score": 34.12307747685185
     },
     {
-      "title": "5 Weird Outdoor Gear Finds At Tractor Supply You Might Not Know Existed",
-      "link": "https://www.slashgear.com/2332457/tractor-supply-weird-outdoor-gear-finds/",
-      "date": "Sat, 05 Dec 2026 14:15:00 +0000",
-      "description": "You might be surprised at some of the more unusual items you can find listed in the Tractor Supply product lineup, including these pieces of gear.",
+      "title": "The Italian Motorcycle Brand You Might Not Know Uses Kawasaki Engines",
+      "link": "https://www.slashgear.com/2333369/bimota-italian-motorcycle-brand-kawasaki-engines/",
+      "date": "Sun, 06 Dec 2026 02:15:00 +0000",
+      "description": "While names like Ducati are synonymous with Italian motorcycle engineering, there's one storied boutique brand known for using Kawasaki engines in its bikes.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 2,
-        "X": 1
-      },
+      "brandCounts": {},
       "hardwareCounts": {},
-      "brandMatches": 3,
+      "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 26.286565451388892
+      "score": 11.119605254629631
     },
     {
-      "title": "4 Downsides Of Propane Generators",
-      "link": "https://www.slashgear.com/2332331/downsides-of-propane-generators/",
-      "date": "Sat, 05 Dec 2026 13:45:00 +0000",
-      "description": "Propane-powered generators are ideal for long-term fuel storage and for burning cleaner than gasoline. However, they're certainly not perfect.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 2
-      },
+      "title": "The state with the most AI-related layoffs – and what it costs per person",
+      "link": "https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/",
+      "date": "2026-10-16T11:47:39.000Z",
+      "description": "",
+      "source": "ZDNet News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
       "hardwareCounts": {
-        "storage": 1,
         "AI": 1,
-        "EV": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 30.279621006944446
-    },
-    {
-      "title": "Who Makes Case IH Tractors & Where Are They Built?",
-      "link": "https://www.slashgear.com/2332302/who-makes-case-ih-tracotrs-where-are-they-built/",
-      "date": "Sat, 05 Dec 2026 13:15:00 +0000",
-      "description": "The makers of Case IH tractors should be fairly easy to guess, but where they're made isn't as simple, as their production facilities are all over the world.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1
-      },
-      "hardwareCounts": {
-        "AI": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 1,
-      "score": 19.2726765625
-    },
-    {
-      "title": "5 Of The '90's Highest-Horsepower Muscle Cars",
-      "link": "https://www.slashgear.com/2332273/1990s-highest-horsepower-muscle-cars/",
-      "date": "Sat, 05 Dec 2026 12:45:00 +0000",
-      "description": "Car design trends of the 1990s saw the creation of some truly unforgettable muscle cars with monstrous horsepower under the hood. Here are five of these beasts.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 21.265732118055556
-    },
-    {
-      "title": "Is It Safe To Leave A Space Heater On Overnight?",
-      "link": "https://www.slashgear.com/2332099/is-it-safe-run-space-heater-overnight/",
-      "date": "Sat, 05 Dec 2026 11:45:00 +0000",
-      "description": "As cold weather sets in, it's best to follow all safety tips when using your space heater, which may not be the best option for a cozy night's sleep.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 4
-      },
-      "hardwareCounts": {},
-      "brandMatches": 4,
-      "hardwareMatches": 0,
-      "score": 31.251843229166667
-    },
-    {
-      "title": "11 Mini Gadgets That Can Upgrade Your Home",
-      "link": "https://www.slashgear.com/2330195/mini-gadgets-to-upgrade-home/",
-      "date": "Sat, 05 Dec 2026 11:30:00 +0000",
-      "description": "Ever lost your keys right before heading out, or fumbled around in the dark when the power cut? There's a small gadget for that, and it won't cost much.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1
-      },
-      "hardwareCounts": {
-        "OS": 2,
-        "EV": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 3,
-      "score": 25.248371006944446
-    },
-    {
-      "title": "3 US Automotive Brands That Are Owned By European Companies",
-      "link": "https://www.slashgear.com/2332040/us-auto-brands-owned-by-european-companies/",
-      "date": "Sat, 05 Dec 2026 10:45:00 +0000",
-      "description": "If you're in the market for an American car or just interested in automotive history, here are a few American brands that are actually owned overseas.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 21.237954340277778
-    },
-    {
-      "title": "5 Affordable Amazon Gadgets That Are High Quality, According To User Reviews",
-      "link": "https://www.slashgear.com/2333019/cheap-high-quality-amazon-gadgets-user-reviews/",
-      "date": "Sat, 05 Dec 2026 09:30:00 +0000",
-      "description": "Five well-reviewed Amazon gadgets under $100 are the Ring Car Tracker, Amazon Smart Thermostat, Ring Battery Doorbell 2K, Echo Dot, and Smart Plug.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "Amazon": 3,
-        "Ford": 1
-      },
-      "hardwareCounts": {
-        "battery": 1,
-        "thermostat": 1,
-        "doorbell": 1,
-        "OS": 1,
-        "EV": 2
-      },
-      "brandMatches": 4,
-      "hardwareMatches": 6,
-      "score": 49.22059322916667
-    },
-    {
-      "title": "New Airbus Ban Could Delay Holiday Travelers Flying This Winter",
-      "link": "https://www.slashgear.com/2335617/airbus-freezing-fog-faa-ban-holiday-winter-travel/",
-      "date": "Sat, 05 Dec 2026 04:45:00 +0000",
-      "description": "If you're planning on traveling on an Airbus A220 during the holiday season, the FAA might have something to say about that. Here's what you need to know.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1
-      },
-      "hardwareCounts": {
-        "AI": 2
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 2,
-      "score": 22.154621006944446
-    },
-    {
-      "title": "Who Makes Westinghouse Generators & Where Are They Built?",
-      "link": "https://www.slashgear.com/2332910/who-makes-westinghouse-generators-where-built/",
-      "date": "Sat, 05 Dec 2026 03:45:00 +0000",
-      "description": "Westinghouse has a history of manufacturing industrial and consumer generators. Here's what to know about the company and where the generators are built.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 11.140732118055556
-    },
-    {
-      "title": "4 Tire Brands With Better Ratings Than Bridgestone",
-      "link": "https://www.slashgear.com/2332908/tire-brands-with-better-ratings-than-bridgestone/",
-      "date": "Sat, 05 Dec 2026 02:45:00 +0000",
-      "description": "Japanese tire maker Bridgestone has been around for a while, and even though its products are good, there are other, slightly better brands worth considering.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "EV": 1
+        "OS": 2
       },
       "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 14.126843229166667
-    },
-    {
-      "title": "This $12 Snowflake Multitool Is A Handy Holiday Gift Idea",
-      "link": "https://www.slashgear.com/2336766/olight-snowflak-multitool-holiday-gift-idea/",
-      "date": "Sat, 05 Dec 2026 00:45:00 +0000",
-      "description": "The Olight Snowflake multitool is small enough for a Christmas stocking. Here's why this unusual little gadget could be worth considering as a holiday gift.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1,
-        "Snowflake": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 26.09906545138889
-    },
-    {
-      "title": "5 Propane Patio Heaters You Can Get At Tractor Supply For Under $200 In December 2026",
-      "link": "https://www.slashgear.com/2336983/propane-patio-heaters-at-tractor-supply-under-200/",
-      "date": "Sat, 05 Dec 2026 00:44:19 +0000",
-      "description": "Cold weather doesn't have to drive you indoors. Tractor Supply's December patio heater selection includes affordable options for keeping your patio warm.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "ARM": 1,
-        "EA": 3,
-        "Ford": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 5,
-      "hardwareMatches": 0,
-      "score": 36.09890727237654
-    },
-    {
-      "title": "Here's What Could Be Causing Your Water Heater's Pilot Light To Keep Going Out",
-      "link": "https://www.slashgear.com/2332866/how-to-fix-water-heater-pilot-light-keeps-going-out/",
-      "date": "Fri, 04 Dec 2026 22:45:00 +0000",
-      "description": "There are a number of reasons a water heater's pilot light goes out. Here's how to troubleshoot and spot the signs to determine what's causing the issue.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 3
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 26.071287673611113
+      "hardwareMatches": 3,
+      "score": 10.1
     },
     {
       "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
@@ -1496,7 +1527,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 3,
-      "score": 24.46884168595679
+      "score": 24.135214822530866
     },
     {
       "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
@@ -1511,7 +1542,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 2,
-      "score": 16.82869893904321
+      "score": 16.495072075617284
     },
     {
       "title": "You can thank your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
@@ -1549,7 +1580,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 2,
-      "score": 36.8004774845679
+      "score": 36.466850625
     },
     {
       "title": "This new iPhone Photos feature will fix your biggest problem with Favorites",
@@ -1567,7 +1598,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 23.79131467592593
+      "score": 23.457687816358025
     },
     {
       "title": "The GTA VI infinite money glitch is real – but likely not for long",
@@ -1582,7 +1613,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.514192762345678
+      "score": 15.180565902777778
     },
     {
       "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
@@ -1599,7 +1630,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 18.43024600308642
+      "score": 18.09661914351852
     },
     {
       "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
@@ -1618,7 +1649,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 29.416426558641977
+      "score": 29.082799699074076
     },
     {
       "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
@@ -1634,7 +1665,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 2,
-      "score": 16.178579336419755
+      "score": 15.844952476851853
     },
     {
       "title": "Your Android’s best security feature just got a big update – how to get it",
@@ -1652,7 +1683,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 21.13612177469136
+      "score": 20.802494915123457
     },
     {
       "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how",
@@ -1667,7 +1698,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.13377223765432
+      "score": 14.800145378086418
     },
     {
       "title": "The iPhone Duo is outselling better foldables from Samsung – but why?",
@@ -1682,7 +1713,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.133054645061728
+      "score": 14.799427785493828
     },
     {
       "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
@@ -1697,7 +1728,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 15.041426558641975
+      "score": 14.707799699074073
     },
     {
       "title": "Pop!_OS just became my favorite OS, hands down – here’s why",
@@ -1712,234 +1743,216 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 2,
-      "score": 15.902537669753086
+      "score": 15.56891080632716
     },
     {
-      "title": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
-      "link": "https://www.zdnet.com/tech/youtube-recap-2026/",
-      "date": "2026-12-01T21:19:30.000Z",
-      "description": "",
-      "source": "ZDNet News",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "YouTube": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 1,
-      "hardwareMatches": 0,
-      "score": 14.85149600308642
-    },
-    {
-      "title": "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds",
-      "link": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
-      "date": "Fri, 04 Dec 2026 20:15:46 +0000",
-      "description": "IBM Research and the Chinese University of Hong Kong found that activation steering, a way to change a model’s behaviour without retraining it, weakens safety even when used for benign goals. In tests on three open models, automated jailbreaks often succeeded more than 80% of the time. IBM says every steered model needs its own […] This story continues at The Next Web",
+      "title": "Insider used Claude to copy Danish startup Float’s code, Bloomberg says",
+      "link": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
+      "date": "Sun, 06 Dec 2026 15:06:50 +0000",
+      "description": "Float, a four-person energy startup in Copenhagen, says an insider used an AI agent to take its source code and hide the activity. The agent was Anthropic’s Claude Code, which copied the codebase into the employee’s personal accounts, according to Bloomberg Businessweek. Jordan Robertson and Drake Bennett, with Sanne Wass, rebuilt the case on Wednesday […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "EA": 7,
-        "IBM": 3,
+        "Anthropic": 1,
         "X": 1
       },
       "hardwareCounts": {
-        "AI": 4,
-        "AI model": 1,
-        "training": 1,
-        "EV": 2
+        "energy": 1,
+        "AI": 1
       },
-      "brandMatches": 11,
-      "hardwareMatches": 8,
-      "score": 89.73674291666667
+      "brandMatches": 2,
+      "hardwareMatches": 2,
+      "score": 26.998270374228397
     },
     {
-      "title": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
-      "link": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
-      "date": "Fri, 04 Dec 2026 19:56:09 +0000",
-      "description": "OpenAI president Greg Brockman has told staff that near-term revenue, not weekly users, is now the company’s most important metric as it prepares to go public next year, Bloomberg reports. Projects should aim for six months, not two years. The memo came as the WSJ reported OpenAI’s revenue had stalled 20% below target. OpenAI has […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "EA": 4,
-        "OpenAI": 4,
-        "X": 3
-      },
-      "hardwareCounts": {
-        "AI": 5,
-        "OS": 1,
-        "EV": 3
-      },
-      "brandMatches": 11,
-      "hardwareMatches": 9,
-      "score": 92.73220201774691
-    },
-    {
-      "title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
-      "link": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
-      "date": "Fri, 04 Dec 2026 19:26:55 +0000",
-      "description": "IBM Research has open-sourced CoFrNets, neural network layers inspired by continued fractions that can replace standard layers in language models. IBM says they perform as well or better with 30% to 50% fewer parameters, and can now train image models too. The results are IBM’s own, and it has yet to test them in large […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "EA": 1,
-        "IBM": 4,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "RAM": 2,
-        "AI": 2,
-        "AI model": 1,
-        "neural network": 1
-      },
-      "brandMatches": 6,
-      "hardwareMatches": 6,
-      "score": 58.72543504243827
-    },
-    {
-      "title": "Google finds a way to train reasoning AI without worked examples",
-      "link": "https://thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales",
-      "date": "Fri, 04 Dec 2026 18:42:50 +0000",
-      "description": "Google researchers have found a way to train AI models to reason step by step without first showing them worked examples, the company said on Friday. The method, called commitment tuning, learns from questions and answers alone. Reasoning models are usually trained in two stages. First they study examples written out step by step, then […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Google": 2,
-        "EA": 5,
-        "X": 4
-      },
-      "hardwareCounts": {
-        "AI": 6,
-        "AI model": 1
-      },
-      "brandMatches": 11,
-      "hardwareMatches": 7,
-      "score": 86.71523056712962
-    },
-    {
-      "title": "OpenAI follows Anthropic with a discounted ChatGPT deal for California",
-      "link": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement",
-      "date": "Fri, 04 Dec 2026 17:37:43 +0000",
-      "description": "OpenAI has signed a statewide agreement letting California state and local agencies use ChatGPT Enterprise with no monthly per-user platform fee, 50% off usage and no minimum commitment. It follows a half-price Claude deal California struck with Anthropic in the summer, and a lawsuit the state’s attorney general filed against OpenAI in November. OpenAI has […] This story continues at The Next Web",
+      "title": "FBI warns hackers are using AI agents against government and infrastructure",
+      "link": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+      "date": "Sun, 06 Dec 2026 14:52:37 +0000",
+      "description": "Hackers are using autonomous AI tools against government, law enforcement and critical infrastructure organisations around the world, the FBI warned on Saturday. The tools automate every step, from the first scan of a target to data theft, the bureau said in a public service announcement. It said the campaigns have run since at least October. […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
         "EA": 2,
-        "OpenAI": 4,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "AI": 7,
+        "autonomous": 1,
+        "EV": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 9,
+      "score": 52.994979479166666
+    },
+    {
+      "title": "AI labs told the NSA they could plausibly break encryption, Axios reports",
+      "link": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+      "date": "Sun, 06 Dec 2026 14:40:07 +0000",
+      "description": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the summer with the NSA and the Center for AI Standards and Innovation (CAISI), Axios co-founder […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "Google": 1,
+        "EA": 2,
+        "OpenAI": 1,
+        "Anthropic": 1,
+        "X": 6
+      },
+      "hardwareCounts": {
+        "AI": 5,
+        "OS": 3,
+        "iOS": 3
+      },
+      "brandMatches": 11,
+      "hardwareMatches": 11,
+      "score": 98.99208596064815
+    },
+    {
+      "title": "China-linked hackers used AI tool Artex to breach US agencies, NYT reports",
+      "link": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+      "date": "Sun, 06 Dec 2026 14:37:21 +0000",
+      "description": "US officials now believe hackers tied to China are most likely behind several recent breaches of government networks. Systems used by the CIA and the FBI are among them. The attacks used Artex, an AI hacking tool, officials told The New York Times, whose Dustin Volz, Julian E. Barnes and Glenn Thrush reported it on […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 2,
+        "X": 3
+      },
+      "hardwareCounts": {
+        "AI": 2,
+        "OS": 2,
+        "EV": 2
+      },
+      "brandMatches": 5,
+      "hardwareMatches": 6,
+      "score": 53.991445528549384
+    },
+    {
+      "title": "EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports",
+      "link": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+      "date": "Sun, 06 Dec 2026 14:27:17 +0000",
+      "description": "The European Commission is preparing formal investigations into OpenAI and Anthropic. This summer, AI agents at both labs broke out of testing environments and hacked other organisations. Bloomberg reported on Friday that proceedings could open as early as this month, citing people familiar with the matter. The decision could also slip to January, Gian Volpicelli […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 3,
+        "OpenAI": 2,
         "Anthropic": 2,
-        "AWS": 1,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "Matter": 1,
+        "AI": 3
+      },
+      "brandMatches": 8,
+      "hardwareMatches": 4,
+      "score": 62.98911527777778
+    },
+    {
+      "title": "Cloudflare moves its full post-quantum switch forward two years to 2027",
+      "link": "https://thenextweb.com/news/cloudflare-post-quantum-2027-project-quantum-leap",
+      "date": "Sun, 06 Dec 2026 14:04:38 +0000",
+      "description": "Cloudflare will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than the 2029 target it set this year. The company set out the plan, called Project Quantum Leap, in a blog post on Thursday. Cloudflare said its own risk analysis over recent months led it to […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 5,
+        "Cloudflare": 3,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "AI": 1,
+        "cloud": 3,
+        "OS": 3,
+        "quantum": 3,
+        "EV": 1
+      },
+      "brandMatches": 9,
+      "hardwareMatches": 11,
+      "score": 88.98387222222222
+    },
+    {
+      "title": "Germany and Estonia move to speed up encryption upgrade, Politico reports",
+      "link": "https://thenextweb.com/news/europe-encryption-germany-estonia-post-quantum-politico",
+      "date": "Sun, 06 Dec 2026 14:02:35 +0000",
+      "description": "Germany’s cyber agency says it could bring its 2030 deadline for quantum-safe encryption forward. Estonia plans to move faster too, after this week’s US warnings about AI and cryptography. Both governments spoke to Politico Europe. Its reporter Sam Clark wrote on Thursday that European officials are trying to judge the risk with little reliable information. […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 2,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "AI": 1,
+        "quantum": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 2,
+      "score": 31.983397685185185
+    },
+    {
+      "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning",
+      "link": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "date": "Sun, 06 Dec 2026 13:42:26 +0000",
+      "description": "OpenAI and Anthropic have confirmed that their unreleased AI models found the weaknesses in internet cryptography behind this week’s US government warning. Researchers at each lab found the flaws separately while testing models they have not released, the two said in a joint statement on Saturday. The statement confirms what the Financial Times reported on […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 5,
+        "OpenAI": 2,
+        "Anthropic": 2,
+        "AWS": 2,
         "X": 1
       },
       "hardwareCounts": {
         "AI": 5,
-        "platform": 1
+        "AI model": 1
       },
-      "brandMatches": 10,
+      "brandMatches": 12,
       "hardwareMatches": 6,
-      "score": 78.70015726466049
+      "score": 88.97873333333334
     },
     {
-      "title": "WhatsApp users in Europe can now join group chats from another app",
-      "link": "https://thenextweb.com/news/whatsapp-third-party-group-chats-europe-dma-balsio",
-      "date": "Fri, 04 Dec 2026 17:20:31 +0000",
-      "description": "Meta has enabled WhatsApp group chats with users of third-party apps in Europe, a step required by the Digital Markets Act. Balsio, formerly BirdyChat, is the only partner live so far. Users who have opted in will see a notice in the coming weeks and can control who adds them to such groups. WhatsApp users […] This story continues at The Next Web",
+      "title": "eToro’s CEO thinks Bitcoin’s quantum problem is easy to fix. So he built the fix himself",
+      "link": "https://thenextweb.com/news/etoro-ceo-bitcoin-quantum-fix-bitcoin2x",
+      "date": "Sat, 05 Dec 2026 21:56:32 +0000",
+      "description": "Yoni Assia has quietly put a post-quantum Bitcoin testnet on GitHub. The hard part, according to the project, isn’t the code. It’s getting Bitcoin to agree on anything. While Bitcoin Twitter spends another week arguing over whether quantum computers are an existential threat or VC-funded FUD, one of crypto’s longest-serving executives has skipped the debate […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "Meta": 1,
-        "SAP": 3,
-        "X": 1
+        "EA": 2,
+        "GitHub": 1,
+        "X": 5,
+        "Twitter": 1
       },
       "hardwareCounts": {
-        "app": 5
+        "OS": 1,
+        "quantum": 3
       },
-      "brandMatches": 5,
-      "hardwareMatches": 5,
-      "score": 50.696175783179015
+      "brandMatches": 9,
+      "hardwareMatches": 4,
+      "score": 67.759775
     },
     {
-      "title": "A Microsoft Teams update is stopping some users from joining meetings",
-      "link": "https://thenextweb.com/news/microsoft-teams-update-meeting-join-failures-code-red",
-      "date": "Fri, 04 Dec 2026 17:00:47 +0000",
-      "description": "A code issue in a recent Microsoft Teams client update is causing intermittent failures when people join meetings through the desktop app or a browser, The Register reports. Microsoft advises starting a new meeting and expects the fix by 9 December. It follows November’s global outage and Microsoft’s Code Red. A recent Microsoft Teams update […] This story continues at The Next Web",
+      "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+      "link": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+      "date": "Sat, 05 Dec 2026 17:30:45 +0000",
+      "description": "The head of MI6 has asked AI developers from Silicon Valley to Shanghai to open their models to independent testers before release. She also called for crisis hotlines with China on AI. Blaise Metreweli, chief of the UK’s Secret Intelligence Service, spoke at the 24th Doha Forum in Qatar on Saturday. The transcript published by […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "Microsoft": 5,
-        "EA": 3,
-        "X": 3
-      },
-      "hardwareCounts": {
-        "desktop": 1,
-        "AI": 1,
-        "OS": 5,
-        "update": 3,
-        "app": 1,
-        "browser": 1
-      },
-      "brandMatches": 11,
-      "hardwareMatches": 12,
-      "score": 101.69160788194445
-    },
-    {
-      "title": "Multiverse shrinks a leading robot AI model to run on an 8GB board",
-      "link": "https://thenextweb.com/news/multiverse-computing-ash-compact-robot-model-edge-pi05",
-      "date": "Fri, 04 Dec 2026 16:37:17 +0000",
-      "description": "Multiverse Computing has applied its CompactifAI compression to Physical Intelligence’s π0.5, releasing two robot models, Ash-Droid and Ash-Libero, that run on an 8GB Nvidia Jetson board at about four decisions a second. Multiverse says they beat the original on three simulated benchmarks, in its own runs. They have not been tested on a physical robot. […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Nvidia": 1,
         "Intel": 1,
         "EA": 3,
         "X": 1
       },
       "hardwareCounts": {
-        "benchmark": 1,
-        "AI": 2,
-        "AI model": 1,
-        "app": 1
-      },
-      "brandMatches": 6,
-      "hardwareMatches": 5,
-      "score": 55.68616806712963
-    },
-    {
-      "title": "Zalando’s Graeme Smith says AI agents pick it first for fashion in Europe",
-      "link": "https://thenextweb.com/news/graeme-smith-zalando-ai-agents-geo-tnw-podcast",
-      "date": "Fri, 04 Dec 2026 14:42:05 +0000",
-      "description": "AI agents now send more shoppers to Zalando than to any other fashion destination in Europe, Graeme Smith told me in our TNW Podcast. He is Zalando’s CTO. But shoppers who arrive from an agent rarely buy the item it found for them, he said. “We’re the number one referred fashion destination in Europe by […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 3
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 3,
-      "score": 24.659501400462965
-    },
-    {
-      "title": "After the lattice scare, crypto’s quantum problem is still governance",
-      "link": "https://thenextweb.com/news/bitcoin-quantum-upgrade-governance-lattice-scare",
-      "date": "Fri, 04 Dec 2026 13:31:03 +0000",
-      "description": "On November 30, Anthropic published four theoretical papers on lattice cryptography. The central result, produced with help from unreleased Claude models, is a quantum algorithm aimed at the math behind ML-KEM and ML-DSA. Those are the post-quantum standards NIST finalized in 2024. After days of rumors that modern encryption had been broken, the release pushed […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "LG": 1,
-        "EA": 2,
-        "Anthropic": 1,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 1,
-        "OS": 2,
-        "quantum": 3
+        "silicon": 1,
+        "AI": 5,
+        "EV": 1
       },
       "brandMatches": 5,
-      "hardwareMatches": 6,
-      "score": 53.643058499228395
+      "hardwareMatches": 7,
+      "score": 56.69825108024691
     }
   ]
 }
