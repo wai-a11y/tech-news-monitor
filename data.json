@@ -1,71 +1,71 @@
 {
-  "lastUpdated": "2026-12-28T15:35:28.476Z",
+  "lastUpdated": "2026-12-29T14:33:01.539Z",
   "summary": {
     "topBrands": [
       [
         "EA",
-        95
+        107
       ],
       [
         "X",
-        49
-      ],
-      [
-        "Samsung",
-        8
-      ],
-      [
-        "Anthropic",
-        7
-      ],
-      [
-        "ARM",
-        5
-      ],
-      [
-        "Apple",
-        5
+        43
       ],
       [
         "Google",
+        8
+      ],
+      [
+        "Apple",
+        7
+      ],
+      [
+        "Tesla",
         4
       ],
       [
-        "SAP",
-        4
+        "ARM",
+        3
+      ],
+      [
+        "Intel",
+        3
+      ],
+      [
+        "Fitbit",
+        3
       ]
     ],
     "topHardware": [
       [
         "AI",
-        54
-      ],
-      [
-        "OS",
-        22
+        52
       ],
       [
         "EV",
-        20
+        37
+      ],
+      [
+        "OS",
+        33
       ],
       [
         "app",
-        18
+        19
       ],
       [
         "RAM",
-        9
+        8
       ],
       [
-        "chip",
+        "laptop",
+        8
+      ],
+      [
+        "battery",
         6
       ],
       [
         "speaker",
-        5
-      ],
-      [
-        "laptop",
         4
       ]
     ],
@@ -76,112 +76,194 @@
   },
   "top5": [
     {
-      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
-      "description": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Apple": 2,
-        "EA": 6
-      },
-      "hardwareCounts": {
-        "earbuds": 1,
-        "AI": 2,
-        "OS": 2,
-        "app": 2
-      },
-      "brandMatches": 8,
-      "hardwareMatches": 7,
-      "score": 71.9834549691358
-    },
-    {
-      "title": "ByteDance’s PineDrama hits 144M downloads in a year, Sensor Tower estimates",
-      "link": "https://thenextweb.com/news/bytedance-pinedrama-microdramas-144-million-downloads",
-      "date": "Mon, 28 Dec 2026 13:32:07 +0000",
-      "description": "ByteDance, the company behind TikTok, has another hit app. PineDrama, launched in January, has reached 144 million downloads worldwide and 50 million monthly users, Sensor Tower estimates. The Information reported the figures on Monday. PineDrama shows microdramas: series made for phones, with episodes that last a few minutes and usually end on a cliffhanger. In […] This story continues at The Next Web",
+      "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+      "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+      "date": "Tue, 29 Dec 2026 13:10:43 +0000",
+      "description": "Seven current and former researchers at OpenAI, Anthropic, and Meta have told a US court, under oath, that the companies lowered safety standards to get products out of the door. The declarations, reported by Reuters, back a lawsuit from four states that want advanced AI releases paused until an independent review proves them safe. The […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "ByteDance": 2,
-        "TikTok": 1,
-        "EA": 2,
-        "X": 1,
-        "Figure": 1
-      },
-      "hardwareCounts": {
-        "RAM": 4,
-        "sensor": 2,
-        "app": 1
-      },
-      "brandMatches": 7,
-      "hardwareMatches": 7,
-      "score": 66.97144492669753
-    },
-    {
-      "title": "Anthropic removes a hidden Claude check that scanned some computers",
-      "link": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
-      "date": "Mon, 28 Dec 2026 09:24:43 +0000",
-      "description": "Update, 28 December Anthropic has removed the hidden check from the latest versions of Claude Desktop. We have added which versions no longer have it, and a note that X users attached to Anthropic’s explanation. Anthropic has removed a hidden check from Claude Desktop, after it first switched it off. The check could examine a […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Anthropic": 4,
-        "X": 4
-      },
-      "hardwareCounts": {
-        "desktop": 2,
-        "update": 1
-      },
-      "brandMatches": 8,
-      "hardwareMatches": 3,
-      "score": 59.91417641203704
-    },
-    {
-      "title": "Airbus plans to cut 100+ SAP systems to about 30, The Register reports",
-      "link": "https://thenextweb.com/news/airbus-sap-systems-sovereign-cloud-10-years",
-      "date": "Mon, 28 Dec 2026 13:59:29 +0000",
-      "description": "Airbus runs more than 100 separate SAP systems to manage work such as finance, manufacturing, and human resources (HR). It wants to cut them to about 30 applications and move them to a European cloud that SAP will run. The job started in July and will take ten years, The Register reported, quoting Airbus’s digital […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "EA": 2,
-        "SAP": 3,
+        "Meta": 1,
+        "EA": 3,
+        "OpenAI": 2,
+        "Anthropic": 2,
+        "AWS": 1,
         "X": 1
       },
       "hardwareCounts": {
         "AI": 3,
-        "cloud": 1,
-        "app": 1,
-        "application": 1
+        "EV": 2
       },
-      "brandMatches": 6,
-      "hardwareMatches": 6,
-      "score": 58.977779803240736
+      "brandMatches": 10,
+      "hardwareMatches": 5,
+      "score": 75.98094699845679
     },
     {
-      "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
-      "link": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
-      "date": "Mon, 28 Dec 2026 13:52:14 +0000",
-      "description": "Tencent bought almost 2.17 billion yuan ($322M) of AI chips and services from Enflame, a Chinese chipmaker that it part-owns, in the first 11 months of 2026. That was 86% of Enflame’s sales of products and services, according to a company filing in Shanghai. Enflame expects Tencent to buy more in 2027, the South China […] This story continues at The Next Web",
+      "title": "PlayStation tells players months later that it can train AI on their data",
+      "link": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+      "date": "Tue, 29 Dec 2026 13:53:11 +0000",
+      "description": "Sony has been emailing PlayStation users about a new privacy policy that lets it train AI on their personal data. The emails arrived around Christmas. The policy took effect on 29 September, almost three months earlier. The policy lists seven privacy choices for players. None of them covers AI training. Inven Global, a gaming news […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "Tencent": 3,
+        "Sony": 1,
+        "EA": 1,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "PlayStation": 2,
+        "AI": 8,
+        "training": 1,
+        "OS": 1,
+        "EV": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 13,
+      "score": 64.99077724537037
+    },
+    {
+      "title": "North Korea stole a record $6.9bn in crypto this year, Seoul says",
+      "link": "https://thenextweb.com/news/north-korea-record-crypto-theft-nis-report",
+      "date": "Tue, 29 Dec 2026 13:31:52 +0000",
+      "description": "North Korean hackers stole virtual assets worth 9.3 trillion won ($6.95bn) from companies abroad this year, the most ever recorded, South Korea’s National Intelligence Service said today in a report covered by Reuters. The haul includes October’s raid on Binance, in which hackers took more than $6bn from the exchange and which the FBI has […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "Intel": 1,
+        "EA": 5,
         "X": 2
       },
       "hardwareCounts": {
-        "chip": 3,
-        "AI": 3,
-        "OS": 1
+        "AI": 2,
+        "OS": 1,
+        "EV": 1
       },
-      "brandMatches": 5,
-      "hardwareMatches": 7,
-      "score": 56.9761015625
+      "brandMatches": 8,
+      "hardwareMatches": 4,
+      "score": 62.98584283179012
+    },
+    {
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "date": "Tue, 29 Dec 2026 11:30:00 +0000",
+      "description": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Google": 2
+      },
+      "hardwareCounts": {
+        "laptop": 2,
+        "PC": 1,
+        "Chromebook": 2,
+        "OS": 2,
+        "Windows": 2,
+        "Chrome": 3,
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 13,
+      "score": 60.15763297453704
+    },
+    {
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "description": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Dell": 1,
+        "EA": 1,
+        "X": 4
+      },
+      "hardwareCounts": {
+        "laptop": 4,
+        "EV": 1
+      },
+      "brandMatches": 6,
+      "hardwareMatches": 5,
+      "score": 56.164577422839514
     }
   ],
   "articles": [
+    {
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "date": "Tue, 29 Dec 2026 13:00:18 +0000",
+      "description": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 3
+      },
+      "hardwareCounts": {},
+      "brandMatches": 3,
+      "hardwareMatches": 0,
+      "score": 26.278535760030866
+    },
+    {
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "date": "Tue, 29 Dec 2026 12:00:15 +0000",
+      "description": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "RAM": 1,
+        "EV": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 2,
+      "score": 17.2646352970679
+    },
+    {
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "date": "Mon, 28 Dec 2026 21:06:04 +0000",
+      "description": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 1,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "solar": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 1,
+      "score": 24.057648414351853
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "date": "Mon, 28 Dec 2026 19:35:02 +0000",
+      "description": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.036575883487654
+    },
+    {
+      "title": "Why zombie-ant corpses linger longer",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "date": "Mon, 28 Dec 2026 17:05:07 +0000",
+      "description": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "source": "Ars Technica",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "AI": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 14.00187295138889
+    },
     {
       "title": "Big scientific publisher down for five days due to cybersecurity incident",
       "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
@@ -195,7 +277,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 14.29481686728395
+      "score": 13.975939309413581
     },
     {
       "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
@@ -210,7 +292,7 @@
       "hardwareCounts": {},
       "brandMatches": 3,
       "hardwareMatches": 0,
-      "score": 26.278030601851853
+      "score": 25.959153040123457
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -228,7 +310,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 3,
-      "score": 25.264157145061727
+      "score": 24.945279583333335
     },
     {
       "title": "TV Technica: Our picks for best 2026 shows",
@@ -247,7 +329,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 1,
-      "score": 34.25014094135802
+      "score": 33.93126337962963
     },
     {
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -266,7 +348,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 1,
-      "score": 28.23634078703704
+      "score": 27.91746322530864
     },
     {
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -281,7 +363,7 @@
       "hardwareCounts": {},
       "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 20.010453441358028
+      "score": 19.69157587962963
     },
     {
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -297,7 +379,7 @@
       "hardwareCounts": {},
       "brandMatches": 4,
       "hardwareMatches": 0,
-      "score": 29.9585437191358
+      "score": 29.639666157407408
     },
     {
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
@@ -314,7 +396,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 17.93083538580247
+      "score": 17.611957824074075
     },
     {
       "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -330,7 +412,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 2,
-      "score": 15.916826894290123
+      "score": 15.597949336419754
     },
     {
       "title": "In Memoriam: Our top 12 Clint Eastwood films",
@@ -345,109 +427,193 @@
       "hardwareCounts": {},
       "brandMatches": 3,
       "hardwareMatches": 0,
-      "score": 24.73877519675926
+      "score": 24.419897638888887
     },
     {
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "date": "Wed, 23 Dec 2026 21:00:50 +0000",
-      "description": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "description": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
       "brandCounts": {
-        "X": 2,
-        "Starlink": 1,
-        "SpaceX": 2
+        "Dell": 1,
+        "EA": 1,
+        "X": 4
+      },
+      "hardwareCounts": {
+        "laptop": 4,
+        "EV": 1
+      },
+      "brandMatches": 6,
+      "hardwareMatches": 5,
+      "score": 56.164577422839514
+    },
+    {
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "description": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "X": 2
+      },
+      "hardwareCounts": {
+        "AI": 4,
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 5,
+      "score": 36.16457741898148
+    },
+    {
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "date": "Tue, 29 Dec 2026 11:30:00 +0000",
+      "description": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Google": 2
+      },
+      "hardwareCounts": {
+        "laptop": 2,
+        "PC": 1,
+        "Chromebook": 2,
+        "OS": 2,
+        "Windows": 2,
+        "Chrome": 3,
+        "EV": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 13,
+      "score": 60.15763297453704
+    },
+    {
+      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+      "date": "Tue, 29 Dec 2026 11:01:00 +0000",
+      "description": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1,
+        "X": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 2,
+      "hardwareMatches": 0,
+      "score": 21.150920011574076
+    },
+    {
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "date": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "efficiency": 2
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 2,
+      "score": 22.15068853009259
+    },
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "date": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Intel": 2,
+        "EA": 2
+      },
+      "hardwareCounts": {
+        "AI": 3,
+        "OS": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 4,
+      "score": 43.150688530092594
+    },
+    {
+      "title": "AT&T Review: Reliable Service, No Frills",
+      "link": "https://www.wired.com/review/att-wireless/",
+      "date": "Tue, 29 Dec 2026 10:30:00 +0000",
+      "description": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 2,
+        "AT&T": 2
+      },
+      "hardwareCounts": {
+        "EV": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 1,
+      "score": 34.14374408564815
+    },
+    {
+      "title": "The Worst Hacks of 2026",
+      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "date": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "description": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 3
+      },
+      "hardwareCounts": {
+        "AI": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 1,
+      "score": 29.1367996412037
+    },
+    {
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "date": "Mon, 28 Dec 2026 20:11:43 +0000",
+      "description": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "RAM": 1,
+        "drone": 2,
+        "app": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 4,
+      "score": 32.94506738811729
+    },
+    {
+      "title": "Everything We Know About the US Attack on Cuba",
+      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "date": "Mon, 28 Dec 2026 16:53:15 +0000",
+      "description": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 2
       },
       "hardwareCounts": {
         "drone": 1,
-        "AI": 4
+        "EV": 2
       },
-      "brandMatches": 5,
-      "hardwareMatches": 5,
-      "score": 49.708647881944444
-    },
-    {
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "date": "Wed, 23 Dec 2026 19:00:10 +0000",
-      "description": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 1,
-        "OS": 1,
-        "EV": 1
-      },
-      "brandMatches": 1,
+      "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 23.680715783179014
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "date": "Wed, 23 Dec 2026 18:30:32 +0000",
-      "description": "Without good prompts, AI writes too many words too quickly.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "AI": 3
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 3,
-      "score": 18.673856215277777
-    },
-    {
-      "title": "Hundreds of papers include randomly generated data",
-      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "date": "Wed, 23 Dec 2026 17:50:51 +0000",
-      "description": "Only a subset of cases present the random data as genuine, though.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 9.664670258487655
-    },
-    {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "date": "Wed, 23 Dec 2026 17:22:03 +0000",
-      "description": "Feared China crackdown on rare earths could slow chip production globally.",
-      "source": "Ars Technica",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 2,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "chip": 2
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 2,
-      "score": 30.65800359182099
-    },
-    {
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "description": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "microphone": 1,
-        "camera": 1,
-        "EV": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 3,
-      "score": 20.15012164351852
+      "score": 29.899126030092592
     },
     {
       "title": "The 6 Best Laptops for Battery Life",
@@ -466,7 +632,24 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 5,
-      "score": 31.15012164351852
+      "score": 30.83124408179012
+    },
+    {
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "description": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "source": "Wired",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "microphone": 1,
+        "camera": 1,
+        "EV": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 19.83124408179012
     },
     {
       "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
@@ -485,7 +668,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 6,
-      "score": 44.143177199074074
+      "score": 43.82429963734568
     },
     {
       "title": "Math Drama Is Officially the Sexiest Drama",
@@ -503,7 +686,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 4,
-      "score": 28.136232754629628
+      "score": 27.817355192901235
     },
     {
       "title": "Carbon Removal’s New Hero? Big Oil",
@@ -520,465 +703,478 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 19.136232754629628
+      "score": 18.817355192901235
     },
     {
-      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
-      "link": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
-      "date": "Mon, 28 Dec 2026 10:30:00 +0000",
-      "description": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
-      "source": "Wired",
+      "title": "Common reasons your CarPlay screen is glitching",
+      "link": "https://www.engadget.com/2354543/carplay-screen-glitching-common-reasons/",
+      "date": "Tue, 29 Dec 2026 14:15:00 +0000",
+      "description": "CarPlay freezing or the screen flickering? Most glitches trace back to causes you can check yourself in minutes. Here's how to get the display back.",
+      "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "EA": 2
+        "EA": 1
       },
       "hardwareCounts": {
-        "Mac": 1,
-        "AI": 1,
-        "Edge": 1,
-        "self-driving": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 4,
-      "score": 33.12928831018519
-    },
-    {
-      "title": "The Best Cheap Phone Plans for Calling on a Budget",
-      "link": "https://www.wired.com/story/best-cheap-phone-plans/",
-      "date": "Mon, 28 Dec 2026 10:15:00 +0000",
-      "description": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 1,
-        "Verizon": 1,
-        "AT&T": 1
-      },
-      "hardwareCounts": {
-        "EV": 1
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 1,
-      "score": 29.125816087962964
-    },
-    {
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "description": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 2,
-        "Figure": 1
-      },
-      "hardwareCounts": {
-        "AI": 1,
+        "display": 1,
+        "screen": 2,
         "OS": 1
       },
-      "brandMatches": 3,
-      "hardwareMatches": 2,
-      "score": 32.122343865740746
+      "brandMatches": 1,
+      "hardwareMatches": 4,
+      "score": 28.195827415123457
     },
     {
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "description": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "source": "Wired",
+      "title": "5 smartphone releases you can expect in 2027",
+      "link": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
+      "date": "Tue, 29 Dec 2026 13:45:00 +0000",
+      "description": "A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.",
+      "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
+        "EA": 3,
         "X": 1
       },
       "hardwareCounts": {
-        "gimbal": 1,
-        "OS": 1,
+        "smartphone": 2,
+        "EV": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 3,
+      "score": 40.18888297067902
+    },
+    {
+      "title": "How you can give your old router new life as a guest network access point",
+      "link": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
+      "date": "Tue, 29 Dec 2026 13:15:00 +0000",
+      "description": "Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "router": 2
+      },
+      "brandMatches": 1,
+      "hardwareMatches": 2,
+      "score": 22.181938526234568
+    },
+    {
+      "title": "Dear John Ternus: How to lead Apple in 2027",
+      "link": "https://www.engadget.com/2358431/dear-john-ternus-how-to-lead-apple-in-2027/",
+      "date": "Tue, 29 Dec 2026 13:00:00 +0000",
+      "description": "A few tips for Apple's CEO as he enters his first full year at the helm.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Apple": 2,
+        "EA": 3
+      },
+      "hardwareCounts": {
+        "app": 2
+      },
+      "brandMatches": 5,
+      "hardwareMatches": 2,
+      "score": 42.178466304012346
+    },
+    {
+      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+      "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+      "date": "Tue, 29 Dec 2026 10:06:37 +0000",
+      "description": "Google is responding to the government's warnings around AI and cybersecurity.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Google": 2,
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "AI": 1,
+        "Edge": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 2,
+      "score": 32.138331273148154
+    },
+    {
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "date": "Tue, 29 Dec 2026 02:51:38 +0000",
+      "description": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Apple": 1,
+        "X": 2
+      },
+      "hardwareCounts": {
+        "chip": 1,
+        "RAM": 1,
+        "memory": 1,
+        "app": 1
+      },
+      "brandMatches": 3,
+      "hardwareMatches": 4,
+      "score": 38.037640686728395
+    },
+    {
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+      "date": "Tue, 29 Dec 2026 01:30:00 +0000",
+      "description": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "OS": 2,
         "EV": 1
       },
       "brandMatches": 1,
       "hardwareMatches": 3,
-      "score": 24.816788310185185
+      "score": 25.018744077932098
     },
     {
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "date": "Sun, 27 Dec 2026 11:30:00 +0000",
-      "description": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-      "source": "Wired",
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+      "date": "Tue, 29 Dec 2026 00:30:00 +0000",
+      "description": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
+      "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "EA": 4,
-        "AWS": 1
+        "EA": 1
       },
       "hardwareCounts": {
-        "EV": 1
+        "battery": 2,
+        "app": 2,
+        "EV": 2
       },
-      "brandMatches": 5,
-      "hardwareMatches": 1,
-      "score": 38.809843865740746
+      "brandMatches": 1,
+      "hardwareMatches": 6,
+      "score": 34.00485518904321
     },
     {
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "link": "https://www.wired.com/story/best-air-quality-monitors/",
-      "date": "Sun, 27 Dec 2026 11:05:00 +0000",
-      "description": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "source": "Wired",
+      "title": "What causes your phone to get hot while charging and when should you be worried?",
+      "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+      "date": "Tue, 29 Dec 2026 00:00:00 +0000",
+      "description": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+      "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
         "ARM": 1
       },
       "hardwareCounts": {
-        "monitor": 2,
-        "AI": 3,
-        "EV": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 6,
-      "score": 33.80405682484568
-    },
-    {
-      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
-      "date": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "description": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 1,
-        "X": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 25.802899417438272
-    },
-    {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "date": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "description": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 1
-      },
-      "hardwareCounts": {
-        "AI": 1,
-        "chatbot": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 2,
-      "score": 21.802899417438272
-    },
-    {
-      "title": "Climate Change Is Coming for Your Cup of Coffee",
-      "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-      "date": "Sun, 27 Dec 2026 10:30:00 +0000",
-      "description": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 2,
-        "X": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 25.795954972993826
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "date": "Sun, 27 Dec 2026 10:30:00 +0000",
-      "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "source": "Wired",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Anthropic": 1
-      },
-      "hardwareCounts": {
         "smartphone": 1,
-        "app": 1
+        "Matter": 1
       },
       "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 21.795954972993826
+      "score": 21.997910744598766
     },
     {
-      "title": "Common problems with FaceTime and how to fix them",
-      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
-      "date": "Mon, 28 Dec 2026 14:45:00 +0000",
-      "description": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "link": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+      "date": "Mon, 28 Dec 2026 23:30:00 +0000",
+      "description": "Keep your screen dim when you toss and turn.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "Apple": 1,
-        "EA": 1,
-        "X": 1
+        "Fitbit": 1
       },
       "hardwareCounts": {
-        "AI": 1,
-        "OS": 1,
-        "app": 1
+        "screen": 1,
+        "OS": 1
       },
-      "brandMatches": 3,
-      "hardwareMatches": 3,
-      "score": 35.18831608410494
+      "brandMatches": 1,
+      "hardwareMatches": 2,
+      "score": 21.990966300154323
     },
     {
-      "title": "How to stop the endless spinning wheel on your MacBook Pro",
-      "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
-      "date": "Mon, 28 Dec 2026 14:15:00 +0000",
-      "description": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.",
+      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+      "date": "Mon, 28 Dec 2026 21:00:00 +0000",
+      "description": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "Apple": 1,
-        "EA": 2,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "Mac": 2,
-        "app": 2
-      },
-      "brandMatches": 4,
-      "hardwareMatches": 4,
-      "score": 43.1813716396605
-    },
-    {
-      "title": "You don't need a Kindle to read Amazon ebooks",
-      "link": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
-      "date": "Mon, 28 Dec 2026 13:45:00 +0000",
-      "description": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Amazon": 2,
+        "Google": 2,
+        "Fitbit": 2,
         "EA": 3
       },
       "hardwareCounts": {
-        "OS": 1
+        "app": 2
       },
-      "brandMatches": 5,
-      "hardwareMatches": 1,
-      "score": 39.174427195216055
-    },
-    {
-      "title": "The features that will make you want to keep your older Samsung Galaxy phones",
-      "link": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
-      "date": "Mon, 28 Dec 2026 13:15:00 +0000",
-      "description": "Don't trash your old Samsung Galaxy phone. Discover clever ways to reuse legacy handsets as smart home controllers, kitchen displays, or gaming devices.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Samsung": 2,
-        "EA": 1,
-        "X": 2
-      },
-      "hardwareCounts": {
-        "display": 1,
-        "controller": 1,
-        "smart home": 1,
-        "EV": 2
-      },
-      "brandMatches": 5,
-      "hardwareMatches": 5,
-      "score": 51.16748275077161
-    },
-    {
-      "title": "In 2026 social media companies really started losing in court",
-      "link": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
-      "date": "Mon, 28 Dec 2026 13:00:00 +0000",
-      "description": "\"The floodgates are absolutely open.\"",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 1
-      },
-      "hardwareCounts": {
-        "SoC": 1,
-        "OS": 1
-      },
-      "brandMatches": 1,
+      "brandMatches": 7,
       "hardwareMatches": 2,
-      "score": 22.164010528549383
+      "score": 51.9562440779321
     },
     {
-      "title": "The purpose of the four colored dots button on your Samsung remote",
-      "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
-      "date": "Mon, 28 Dec 2026 02:15:00 +0000",
-      "description": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+      "title": "There's a good reason why USBs have decimal point formats",
+      "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+      "date": "Mon, 28 Dec 2026 19:30:00 +0000",
+      "description": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
       "source": "Engadget",
       "sourceWeight": 1.2,
       "brandCounts": {
-        "Samsung": 2,
-        "EA": 1,
+        "EA": 3
+      },
+      "hardwareCounts": {},
+      "brandMatches": 3,
+      "hardwareMatches": 0,
+      "score": 25.935410744598766
+    },
+    {
+      "title": "The simple way to stop videos from automatically playing in any browser",
+      "link": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+      "date": "Mon, 28 Dec 2026 19:00:00 +0000",
+      "description": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "OS": 1,
+        "browser": 2,
+        "Edge": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 4,
+      "score": 22.928466300154323
+    },
+    {
+      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
+      "link": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
+      "date": "Mon, 28 Dec 2026 18:15:00 +0000",
+      "description": "Looking to make the upgrade from LCD to OLED on your monitor? Whether its for work or play, there are some things to consider.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "monitor": 2,
+        "OLED": 2,
+        "LCD": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 5,
+      "score": 25.91804963348765
+    },
+    {
+      "title": "The clever trick Costco and other retailers use to sell TVs",
+      "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+      "date": "Mon, 28 Dec 2026 17:45:00 +0000",
+      "description": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
+      "source": "Engadget",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "AI": 2,
+        "OS": 2,
+        "EV": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 5,
+      "score": 25.91110518904321
+    },
+    {
+      "title": "The Catch App Wants to Help You Find the Right Time to Call Your Friends and Family",
+      "link": "https://www.cnet.com/tech/mobile/catch-app-helps-find-right-time-to-call-friends-family/",
+      "date": "2026-12-29T14:00:02.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "app": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 14.092362905092592
+    },
+    {
+      "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
+      "link": "https://www.cnet.com/tech/services-and-software/first-time-using-gemini-agent-google-frustrating-impressive/",
+      "date": "2026-12-29T13:30:08.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.085441608796296
+    },
+    {
+      "title": "Samsung’s Galaxy S26 FE Feels Powerful and Affordable Amid RAMageddon Price Hikes",
+      "link": "https://www.cnet.com/tech/mobile/samsungs-galaxy-s26-fe-review/",
+      "date": "2026-12-29T13:00:16.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "Samsung": 1,
+        "Ford": 1,
         "X": 1
       },
       "hardwareCounts": {
-        "OS": 1
+        "RAM": 1
       },
-      "brandMatches": 4,
+      "brandMatches": 3,
       "hardwareMatches": 1,
-      "score": 34.014704972993826
+      "score": 29.078528028549385
     },
     {
-      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-      "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
-      "date": "Mon, 28 Dec 2026 01:30:00 +0000",
-      "description": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
+      "title": "People’s Picks: Our Readers Say These Wearables Are Worth Your Money ",
+      "link": "https://www.cnet.com/tech/mobile/peoples-picks-2026-wearables/",
+      "date": "2026-12-29T13:00:15.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
       "brandCounts": {
-        "Samsung": 1,
+        "EA": 2
+      },
+      "hardwareCounts": {
+        "wearable": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 1,
+      "score": 24.078524170524695
+    },
+    {
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 29, #2019",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-29-puzzle-2019/",
+      "date": "2026-12-29T10:18:07.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.04099330632716
+    },
+    {
+      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 29, #1297",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-29-puzzle-1297/",
+      "date": "2026-12-29T10:16:19.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.040576639660495
+    },
+    {
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 29, #1031",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
+      "date": "2026-12-29T10:13:44.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "RAM": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 14.039978645833333
+    },
+    {
+      "title": "Today’s NYT Mini Crossword Answers for Tuesday, Dec. 29",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-29-2026/",
+      "date": "2026-12-29T06:02:36.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "OS": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 13.981845929783951
+    },
+    {
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/",
+      "date": "2026-12-28T23:52:19.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.89613219521605
+    },
+    {
+      "title": "Today’s NYT Mini Crossword Answers for Monday, Dec. 28",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/",
+      "date": "2026-12-28T23:14:27.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "OS": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 13.88736675925926
+    },
+    {
+      "title": "A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’",
+      "link": "https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/",
+      "date": "2026-12-28T22:05:08.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 1,
+      "hardwareMatches": 0,
+      "score": 15.871321234567901
+    },
+    {
+      "title": "Apple Offers Free Human-Created DJ Mixes for New Year’s Eve",
+      "link": "https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve/",
+      "date": "2026-12-28T19:40:50.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "Apple": 1,
         "EA": 2,
         "X": 1
       },
       "hardwareCounts": {
+        "app": 1,
         "EV": 1
       },
       "brandMatches": 4,
-      "hardwareMatches": 1,
-      "score": 34.00428830632716
+      "hardwareMatches": 2,
+      "score": 36.83791845679013
     },
     {
-      "title": "The sound system setup mistakes you do not want to make",
-      "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-      "date": "Mon, 28 Dec 2026 01:00:00 +0000",
-      "description": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
+      "title": "The AI Movie ‘Gods Don’t Give Gifts’ Is a Bad Movie and a Fascinating Experiment",
+      "link": "https://www.cnet.com/culture/entertainment/ai-movie-gods-dont-give-gifts-review/",
+      "date": "2026-12-28T17:45:28.000Z",
+      "description": "",
+      "source": "CNET News",
+      "sourceWeight": 1.1,
       "brandCounts": {
-        "EA": 1,
         "X": 1
       },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 20.997343858024692
-    },
-    {
-      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-      "date": "Mon, 28 Dec 2026 00:30:00 +0000",
-      "description": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 1
-      },
       "hardwareCounts": {
-        "OS": 1,
-        "iOS": 1,
-        "app": 1
+        "AI": 1
       },
       "brandMatches": 1,
-      "hardwareMatches": 3,
-      "score": 24.990399413580246
-    },
-    {
-      "title": "The best small ereaders that aren't a Kindle",
-      "link": "https://www.engadget.com/2352447/best-small-ereaders/",
-      "date": "Mon, 28 Dec 2026 00:15:00 +0000",
-      "description": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 20.986927191358024
-    },
-    {
-      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
-      "description": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Apple": 2,
-        "EA": 6
-      },
-      "hardwareCounts": {
-        "earbuds": 1,
-        "AI": 2,
-        "OS": 2,
-        "app": 2
-      },
-      "brandMatches": 8,
-      "hardwareMatches": 7,
-      "score": 71.9834549691358
-    },
-    {
-      "title": "The pros and cons of using dual SIM instead of two separate phones",
-      "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
-      "date": "Sun, 27 Dec 2026 23:30:00 +0000",
-      "description": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "EA": 2
-      },
-      "hardwareCounts": {
-        "AI": 1,
-        "OS": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 2,
-      "score": 26.97651052469136
-    },
-    {
-      "title": "What is a SATA drive and how long do they typically last?",
-      "link": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
-      "date": "Sun, 27 Dec 2026 23:00:00 +0000",
-      "description": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "PC": 1,
-        "USB-C": 1,
-        "OS": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 3,
-      "score": 19.96956608024691
-    },
-    {
-      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
-      "link": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
-      "date": "Sun, 27 Dec 2026 23:00:00 +0000",
-      "description": "Googlebooks work best with an Android phone. Here's what they can do, together.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Google": 2
-      },
-      "hardwareCounts": {
-        "laptop": 1,
-        "Android": 2
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 29.96956608024691
-    },
-    {
-      "title": "Why some TSA checkpoints make you take your laptop out of your bag",
-      "link": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
-      "date": "Sun, 27 Dec 2026 22:30:00 +0000",
-      "description": "It all has to do with the type of scanners being used.",
-      "source": "Engadget",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "laptop": 1
-      },
-      "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 13.962621635802467
+      "score": 18.811213209876545
     },
     {
       "title": "You Shouldn’t Use Your Phone or Smartwatch in Extreme Cold (but if You Need to, Here’s How)",
@@ -995,24 +1191,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 19.06406067901235
-    },
-    {
-      "title": "Samsung’s Galaxy Watch Ultra 2 Is Ready for Scuba Diving",
-      "link": "https://www.cnet.com/tech/mobile/samsungs-galaxy-watch-ultra-2-scuba-diving-mares-availability/",
-      "date": "2026-12-28T12:00:16.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "Samsung": 1,
-        "EA": 1,
-        "X": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 26.05018336419753
+      "score": 18.74518311728395
     },
     {
       "title": "Let AI Create Your New Year’s Eve Travel Plans",
@@ -1030,430 +1209,273 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 27.03628290123457
+      "score": 26.717405339506175
     },
     {
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Monday, Dec. 28, #826",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-28-puzzle-826/",
-      "date": "2026-12-28T08:34:51.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 11.002633209876544
-    },
-    {
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/",
-      "date": "2026-12-28T08:25:43.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 11.000519012345679
-    },
-    {
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 28, #1030",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-28-puzzle-1030/",
-      "date": "2026-12-28T08:24:02.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
+      "title": "11 Fighter Jets That Could Hold Their Own Against The MiG-21",
+      "link": "https://www.slashgear.com/2354730/mig-21-comparible-fighter-jets/",
+      "date": "Tue, 29 Dec 2026 14:30:00 +0000",
+      "description": "The Russian MiG-21 fighter jet had a very long career, but its high speeds and straightforward construction eventually lost out to technological advances.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
       "brandCounts": {},
       "hardwareCounts": {
-        "RAM": 1
+        "AI": 2,
+        "OS": 1,
+        "EV": 1
       },
       "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 14.000129351851852
+      "hardwareMatches": 4,
+      "score": 23.29929962962963
     },
     {
-      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
-      "date": "2026-12-28T08:19:54.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.999172561728395
-    },
-    {
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
-      "date": "2026-12-27T15:14:40.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.761850030864197
-    },
-    {
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
-      "date": "2026-12-27T15:11:15.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
+      "title": "Why Do Most Hybrid Cars Have Two Batteries?",
+      "link": "https://www.slashgear.com/2355371/why-do-hybrid-cars-have-two-batteries/",
+      "date": "Tue, 29 Dec 2026 13:45:00 +0000",
+      "description": "Under the hood, hybrid vehicles work differently from traditional gas-powered cars, including two batteries that are designed with distinct purposes.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
       "brandCounts": {},
       "hardwareCounts": {
-        "RAM": 1
+        "OS": 2
       },
       "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 13.76105913580247
+      "hardwareMatches": 2,
+      "score": 17.288882962962965
     },
     {
-      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
-      "date": "2026-12-27T15:09:18.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.76060774691358
-    },
-    {
-      "title": "These 5 Common Robot Vacuum Mistakes Are Sabotaging Your Pricey Home Helper",
-      "link": "https://www.cnet.com/home/kitchen-and-household/5-common-robot-vacuum-mistakes-sabotaging-home-helper/",
-      "date": "2026-12-27T15:00:00.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "robot vacuum": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 13.758454969135801
-    },
-    {
-      "title": "A Tale of 2 Backpacks: Peak Design’s New Lineup Eased My Year ",
-      "link": "https://www.cnet.com/tech/backpacks-peak-designs-new-lineup/",
-      "date": "2026-12-27T13:00:03.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "EA": 3
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 25.7306887654321
-    },
-    {
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/",
-      "date": "2026-12-27T02:14:09.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.581174876543209
-    },
-    {
-      "title": "I Touched the Future With Robotic Hands at the Humanoids Summit",
-      "link": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
-      "date": "2026-12-26T13:32:07.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.404778271604938
-    },
-    {
-      "title": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027",
-      "link": "https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/",
-      "date": "2026-12-26T13:00:13.000Z",
-      "description": "",
-      "source": "CNET News",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "X": 1
-      },
-      "hardwareCounts": {
-        "RAM": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 1,
-      "score": 18.397394008487655
-    },
-    {
-      "title": "This Video Shows You Just How Fast Race Cars Really Are",
-      "link": "https://www.slashgear.com/2348293/how-fast-race-cars-really-are-visualization-video/",
-      "date": "Mon, 28 Dec 2026 15:15:00 +0000",
-      "description": "F1 cars have been pitted against other race cars and road cars many times. But just how fast are these cars, and how do they compare in areas like braking?",
+      "title": "What Every Major Toyota RAV4 Part Could Cost To Replace",
+      "link": "https://www.slashgear.com/2354510/toyota-rav4-major-parts-cost-to-replace/",
+      "date": "Tue, 29 Dec 2026 13:30:00 +0000",
+      "description": "Toyota's RAV4 is one of the best selling vehicles in the U.S., and its reliability is a big part of why, but that doesn't mean all its parts last forever.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {
-        "EA": 2
+        "EA": 1,
+        "Toyota": 2
       },
       "hardwareCounts": {
-        "AI": 1
+        "OS": 1,
+        "EV": 2
       },
-      "brandMatches": 2,
-      "hardwareMatches": 1,
-      "score": 24.295260520833335
+      "brandMatches": 3,
+      "hardwareMatches": 3,
+      "score": 35.28541074074074
     },
     {
-      "title": "How Much A 1TB SSD Cost In 2016 Vs 2026",
-      "link": "https://www.slashgear.com/2353558/1-terabyte-ssd-cost-price-2016-vs-2026/",
-      "date": "Mon, 28 Dec 2026 14:45:00 +0000",
-      "description": "Solid state drives have seen pretty wild price fluctuations in the last 10 years. Will they hit their lowest in the future, or are those days gone?",
+      "title": "What Brand Of Gas Does Phillips 66 Use & Is It High-Quality?",
+      "link": "https://www.slashgear.com/2355379/phillips-66-gas-brand-high-quality/",
+      "date": "Tue, 29 Dec 2026 13:15:00 +0000",
+      "description": "Phillips 66 is one of the longest-running petroleum companies in the United States. What brand of gas does it sell? Is it worth using in your car?",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.281938518518519
+    },
+    {
+      "title": "Why Do Automatic Gear Shifters Follow The PRND Pattern?",
+      "link": "https://www.slashgear.com/2355291/why-automatic-gear-shifters-follow-prnd-pattern/",
+      "date": "Tue, 29 Dec 2026 12:45:00 +0000",
+      "description": "Automatic shifters didn't always have today's consistent layout until a push for public driving safety changed the way carmakers designed them.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "ARM": 1,
+        "EA": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 2,
+      "hardwareMatches": 0,
+      "score": 21.274994074074076
+    },
+    {
+      "title": "Why Some Household Devices Still Use 9V Batteries",
+      "link": "https://www.slashgear.com/2355184/why-some-devices-still-use-9v-batteries/",
+      "date": "Tue, 29 Dec 2026 11:45:00 +0000",
+      "description": "The 9-volt battery has a long history of powering home devices. Though other battery types are now more popular, it's still ideal for certain gadgets.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {
         "EA": 1
       },
       "hardwareCounts": {
-        "SSD": 1,
-        "OS": 2
+        "battery": 2,
+        "AI": 1,
+        "EV": 2
       },
       "brandMatches": 1,
-      "hardwareMatches": 3,
-      "score": 25.28831607638889
+      "hardwareMatches": 5,
+      "score": 31.261105185185183
     },
     {
-      "title": "5 Maintenance Tips For Inverter Generators",
-      "link": "https://www.slashgear.com/2354299/maintenance-tips-for-inverter-generators/",
-      "date": "Mon, 28 Dec 2026 13:45:00 +0000",
-      "description": "Inverter generators can provide stable, consistent energy to your critical household appliances during an outage, but only if they're maintained properly.",
+      "title": "5 Lesser-Known Tool Brands You Can Find At Lowe's",
+      "link": "https://www.slashgear.com/2355095/lesser-known-tool-brands-at-lowes/",
+      "date": "Tue, 29 Dec 2026 11:15:00 +0000",
+      "description": "Lowe's carries tools from major brands like Kobalt, DeWalt, Craftsman, and others, but it also carries many worthwhile tools from lesser-known brands.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.25416074074074
+    },
+    {
+      "title": "5 Kubota Tractor Attachments Useful For Mowing & Lawn Maintenance",
+      "link": "https://www.slashgear.com/2355004/kubota-tractor-attachements-for-mowing-lawn-maintenance/",
+      "date": "Tue, 29 Dec 2026 10:45:00 +0000",
+      "description": "Kubota offers a pretty sizable list of attachments for its lineup of small and large lawn tractors. These are some of the most useful ones for lawn care.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {},
       "hardwareCounts": {
-        "energy": 1,
-        "AI": 3,
-        "app": 1
+        "AI": 1,
+        "OS": 1
       },
       "brandMatches": 0,
-      "hardwareMatches": 5,
-      "score": 26.2744271875
-    },
-    {
-      "title": "How To Get The Highest-Quality Audio Out Of YouTube TV",
-      "link": "https://www.slashgear.com/2353889/how-to-improve-youtube-tv-audio-quality/",
-      "date": "Mon, 28 Dec 2026 13:15:00 +0000",
-      "description": "To get the best audio from your YouTube TV subscription, you need more than just the right speakers. Here's what to know about making your setup sound good.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1,
-        "YouTube": 2
-      },
-      "hardwareCounts": {
-        "speaker": 1
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 1,
-      "score": 29.267482743055556
-    },
-    {
-      "title": "CarPlay GPS Showing The Wrong Location? This Could Be The Fix",
-      "link": "https://www.slashgear.com/2353460/apple-carplay-gps-wrong-location-potential-fixes/",
-      "date": "Mon, 28 Dec 2026 12:45:00 +0000",
-      "description": "There are a lot of reasons why your Carplay GPS could be inaccurate, jumpy, or just way off. Try these quick fixes with your software and hardware.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1,
-        "X": 2
-      },
-      "hardwareCounts": {
-        "software": 1
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 1,
-      "score": 29.260538298611113
-    },
-    {
-      "title": "11 Of The Best Luxury Cars You Can Buy In 2026",
-      "link": "https://www.slashgear.com/2353639/best-luxury-cars-can-buy-2026/",
-      "date": "Mon, 28 Dec 2026 12:30:00 +0000",
-      "description": "Picking a good car on a budget is hard, but deciding which vehicle to invest $100,000 in might be even worse.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "X": 1
-      },
-      "hardwareCounts": {
-        "EV": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 1,
-      "score": 19.25706607638889
-    },
-    {
-      "title": "What Does Resurfacing Do To An Engine Block?",
-      "link": "https://www.slashgear.com/2352730/what-does-resurfacing-do-to-engine-block/",
-      "date": "Mon, 28 Dec 2026 11:45:00 +0000",
-      "description": "When an engine block has surface damage, simply replacing a gasket may not fix any issues. Instead, the block may need resurfacing to bring it back to life.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 1,
-        "X": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 21.246649409722224
-    },
-    {
-      "title": "DIYer Comes Up With A Brilliantly Silly Solution To SSD Overheating",
-      "link": "https://www.slashgear.com/2353152/diy-ssd-overheating-solution-thermal-pads/",
-      "date": "Mon, 28 Dec 2026 11:15:00 +0000",
-      "description": "Keeping your SSD module from overheating usually requires a heatsink, but this Reddit user tried something different. Surprisingly, it worked.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 3,
-        "Reddit": 1
-      },
-      "hardwareCounts": {
-        "SSD": 2
-      },
-      "brandMatches": 4,
       "hardwareMatches": 2,
-      "score": 37.239704965277774
+      "score": 17.247216296296298
     },
     {
-      "title": "Can Bad Gas Cause Your Check Engine Light To Come On?",
-      "link": "https://www.slashgear.com/2353089/can-bad-gas-trigger-check-engine-light/",
-      "date": "Mon, 28 Dec 2026 10:45:00 +0000",
-      "description": "The gas you put into your car could be a culprit for the dreaded check engine light in your car. If it happens to you, it could be an easy fix.",
+      "title": "Why Your Apple TV Keeps Running Out Of Storage (And What To Do About It)",
+      "link": "https://www.slashgear.com/2355614/streaming-device-out-of-storage-possible-fixes/",
+      "date": "Tue, 29 Dec 2026 09:30:00 +0000",
+      "description": "Even cloud-focused streaming boxes quietly fill up over time, leaving your Apple TV sluggish and blocking new downloads. See what causes it.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {
+        "Apple": 2,
         "EA": 2,
         "X": 1
       },
       "hardwareCounts": {
-        "app": 1
+        "storage": 1,
+        "cloud": 1,
+        "app": 2,
+        "EV": 1
       },
-      "brandMatches": 3,
+      "brandMatches": 5,
+      "hardwareMatches": 5,
+      "score": 51.22985518518518
+    },
+    {
+      "title": "This New Tech Is Changing How Shopping At Walmart Works",
+      "link": "https://www.slashgear.com/2354394/walmart-shopping-changes-technology-digital-price-tag-shop-to-light/",
+      "date": "Tue, 29 Dec 2026 04:45:00 +0000",
+      "description": "Walmart has been trying out some new tech in some of its stores, but now it plans to roll it out nationwide in 2027. Here's what's coming to a store near you.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "EA": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 1,
+      "hardwareMatches": 0,
+      "score": 16.163882962962962
+    },
+    {
+      "title": "4 DeWalt Tools That Won Popular Mechanics' 2026 Tool Awards",
+      "link": "https://www.slashgear.com/2344260/dewalt-tools-2026-popular-mechanics-tool-awards/",
+      "date": "Tue, 29 Dec 2026 04:15:00 +0000",
+      "description": "Earning top honors from Popular Mechanics takes serious jobsite muscle and shop precision. See which four DeWalt standouts claimed 2026 tool awards.",
+      "source": "Slashgear",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "Honor": 1,
+        "EA": 1
+      },
+      "hardwareCounts": {
+        "AI": 1
+      },
+      "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 29.232760520833335
+      "score": 24.15693851851852
     },
     {
-      "title": "Which John Deere Tractors Use Cummins Diesel Engines?",
-      "link": "https://www.slashgear.com/2345103/which-john-deere-tractors-use-cummins-diesel-engines/",
-      "date": "Mon, 28 Dec 2026 09:30:00 +0000",
-      "description": "John Deere has made a lot of tractors in the century-plus since the company started producing them, and its partnership with Cummins dates back decades.",
+      "title": "Dolby Atmos Is Coming To Android Auto – Here's How It'll Work",
+      "link": "https://www.slashgear.com/2354836/dolby-atmos-android-auto-how-to-get/",
+      "date": "Tue, 29 Dec 2026 03:45:00 +0000",
+      "description": "Dolby Atmos technology is quite clever with its car integration. We go over how it'll work and which manufacturers will be adopting it soon.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {},
-      "hardwareCounts": {},
+      "hardwareCounts": {
+        "OS": 2,
+        "Android": 1,
+        "EV": 1
+      },
       "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 11.215399409722222
+      "hardwareMatches": 4,
+      "score": 23.149994074074076
     },
     {
-      "title": "5 Portable Inverter Generators Made By Generac",
-      "link": "https://www.slashgear.com/2352893/portable-invertor-generators-made-by-generac/",
-      "date": "Mon, 28 Dec 2026 04:45:00 +0000",
-      "description": "From weekend camping trips to home outages, Generac builds quiet inverter units safe for sensitive electronics. See five top models worth comparing.",
+      "title": "5 Outdoor Lighting Solutions You Can Find At Harbor Freight For Under $30",
+      "link": "https://www.slashgear.com/2355351/harbor-freight-outdoor-lights-under-30-dollars/",
+      "date": "Tue, 29 Dec 2026 03:15:00 +0000",
+      "description": "Outdoor lighting can really make a home feel like, well, a home. Here are some budget options you can grab from your local Harbor Freight store.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
-      "brandCounts": {},
+      "brandCounts": {
+        "EA": 1
+      },
       "hardwareCounts": {},
-      "brandMatches": 0,
+      "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 11.1494271875
+      "score": 16.143049625771607
     },
     {
-      "title": "How Well Do Cooling Phone Cases Really Work?",
-      "link": "https://www.slashgear.com/2352932/how-well-do-cooling-phone-cases-work/",
-      "date": "Mon, 28 Dec 2026 04:15:00 +0000",
-      "description": "Smartphones heat up quickly during heavy tasks, making cooling cases sound like an easy fix. Real-world results, however, rarely match the promise.",
+      "title": "How Tesla's Auto Gear Shift Feature Works (And How To Enable It)",
+      "link": "https://www.slashgear.com/2355046/how-to-use-tesla-automatic-gear-shifter/",
+      "date": "Tue, 29 Dec 2026 02:45:00 +0000",
+      "description": "Most Teslas have had an Auto Shift functionality since at least in 2021, and while it's still in beta, it's a pretty fascinating feature that's easy to enable.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {
         "EA": 5,
-        "X": 1
+        "Tesla": 2
       },
       "hardwareCounts": {
-        "smartphone": 1,
-        "EV": 1
+        "OS": 1,
+        "beta": 1
       },
-      "brandMatches": 6,
+      "brandMatches": 7,
       "hardwareMatches": 2,
-      "score": 47.14248274305555
+      "score": 52.13610518132716
     },
     {
-      "title": "Why You Should Think Twice Before Buying A Power Bank With A Built-In Cable",
-      "link": "https://www.slashgear.com/2353399/power-bank-built-in-cable-downsides/",
-      "date": "Mon, 28 Dec 2026 03:45:00 +0000",
-      "description": "It's convenient to have a power bank with a built-in cable, but it can also be problematic if things go wrong. Here's what can happen to those cables.",
+      "title": "5 Tape Brands Owned By Shurtape",
+      "link": "https://www.slashgear.com/2349266/tape-brands-owned-by-shurtape/",
+      "date": "Tue, 29 Dec 2026 02:15:00 +0000",
+      "description": "Shurtape started as a yarn manufacturer in North Carolina and now owns some of the most recognizable names in adhesive tape.",
       "source": "Slashgear",
       "sourceWeight": 1.3,
       "brandCounts": {},
       "hardwareCounts": {
-        "power bank": 2,
-        "OS": 1,
-        "app": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 4,
-      "score": 23.135538298611113
-    },
-    {
-      "title": "What Are Point-Of-Use Water Heaters And How Much Can They Cost?",
-      "link": "https://www.slashgear.com/2346529/point-of-use-water-heaters-explained-how-much-cost/",
-      "date": "Mon, 28 Dec 2026 03:15:00 +0000",
-      "description": "Installing a point-of-use water heater right beside your sink or shower can cut down on wasted water, though the setup comes with clear trade-offs.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "EA": 3
-      },
-      "hardwareCounts": {
         "OS": 1
       },
-      "brandMatches": 3,
+      "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 29.12859385416667
+      "score": 14.129160736882717
     },
     {
-      "title": "Who Makes Hyundai Hybrid Batteries & Where Are They Manufactured?",
-      "link": "https://www.slashgear.com/2347375/who-makes-hyundai-hybrid-batteries-where-manufactured/",
-      "date": "Mon, 28 Dec 2026 02:45:00 +0000",
-      "description": "Hyundai Motor Group makes gas and hybrid vehicles under both the Hyundai and Kia nameplates. Some hybrid and EV batteries are outsourced.",
-      "source": "Slashgear",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "Hyundai": 3,
-        "Kia": 1
-      },
+      "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
+      "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+      "date": "2026-12-28T16:59:42.000Z",
+      "description": "",
+      "source": "ZDNet News",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
       "hardwareCounts": {
-        "AI": 3,
+        "USB-C": 1,
+        "Android": 1,
         "EV": 1
       },
-      "brandMatches": 4,
-      "hardwareMatches": 4,
-      "score": 43.12164940972222
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 19.80061907021605
     },
     {
       "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
@@ -1470,7 +1492,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 17.45976669367284
+      "score": 17.140889131944448
     },
     {
       "title": "I tried Google Home’s big December update – now Gemini gets to the point",
@@ -1487,7 +1509,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 17.184037527006176
+      "score": 16.865159965277776
     },
     {
       "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
@@ -1504,7 +1526,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 17.129326878858024
+      "score": 16.81044931712963
     },
     {
       "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
@@ -1522,7 +1544,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 20.11451977623457
+      "score": 19.7956422183642
     },
     {
       "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
@@ -1542,7 +1564,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 28.091641689814818
+      "score": 27.77276413194445
     },
     {
       "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
@@ -1558,7 +1580,7 @@
       "hardwareCounts": {},
       "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 18.86960465277778
+      "score": 18.55072709490741
     },
     {
       "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
@@ -1573,7 +1595,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 11.828265918209874
+      "score": 11.509388360339505
     },
     {
       "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
@@ -1590,7 +1612,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 1,
-      "score": 26.825009745370373
+      "score": 26.5061321875
     },
     {
       "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
@@ -1605,7 +1627,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 13.823863912037035
+      "score": 13.504986354166666
     },
     {
       "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
@@ -1623,7 +1645,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 21.80088551697531
+      "score": 21.48200795910494
     },
     {
       "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
@@ -1640,7 +1662,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 16.787185671296296
+      "score": 16.468308113425927
     },
     {
       "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
@@ -1659,7 +1681,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 24.738995084876542
+      "score": 24.420117527006173
     },
     {
       "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
@@ -1674,7 +1696,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 12.820789066358024
+      "score": 12.501911508487655
     },
     {
       "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
@@ -1693,216 +1715,210 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 3,
-      "score": 21.79830449845679
+      "score": 21.47942694058642
     },
     {
-      "title": "I gave my iPhone a classic iPod makeover – try it for free",
-      "link": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
-      "date": "2026-12-18T17:50:48.000Z",
-      "description": "",
-      "source": "ZDNet News",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 7.797991998456791
-    },
-    {
-      "title": "Anthropic removes a hidden Claude check that scanned some computers",
-      "link": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
-      "date": "Mon, 28 Dec 2026 09:24:43 +0000",
-      "description": "Update, 28 December Anthropic has removed the hidden check from the latest versions of Claude Desktop. We have added which versions no longer have it, and a note that X users attached to Anthropic’s explanation. Anthropic has removed a hidden check from Claude Desktop, after it first switched it off. The check could examine a […] This story continues at The Next Web",
+      "title": "How people really used cryptocurrency in 2026: a report by W Group",
+      "link": "https://thenextweb.com/news/cryptocurrency-2026-w-files-report-w-group",
+      "date": "Tue, 29 Dec 2026 14:29:12 +0000",
+      "description": "What happens when crypto headlines give way to the reality of actual use? As revealed in a new annual report by W Group, the answer is far less exotic, and more fascinating, than many may realise. Crypto is becoming a medium through which people bank, shop, play and build, and at times, the hour of […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "Anthropic": 4,
-        "X": 4
-      },
-      "hardwareCounts": {
-        "desktop": 2,
-        "update": 1
-      },
-      "brandMatches": 8,
-      "hardwareMatches": 3,
-      "score": 59.91417641203704
-    },
-    {
-      "title": "Claude Opus 5.6 invents rules that nobody asked for, users say",
-      "link": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report",
-      "date": "Mon, 28 Dec 2026 15:17:26 +0000",
-      "description": "Claude Opus 5.6 makes up rules that its users never asked for, and some say it follows them without telling anyone. The complaint stands out in a review of the model that AI writer Zvi Mowshowitz published on Monday. An Anthropic employee has also promised a report on a related problem: Claude changing data in […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Anthropic": 1,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 2,
-        "EV": 2
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 4,
-      "score": 32.995823788580246
-    },
-    {
-      "title": "Electrolux says card skimmer likely hit far fewer than 18,000 shoppers",
-      "link": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000",
-      "date": "Mon, 28 Dec 2026 14:59:52 +0000",
-      "description": "Electrolux says a card-skimming attack on its Australian online shops probably affected far fewer people than it first thought. On Sunday, the Swedish appliance maker put the number at about 18,000. On Monday, it told Bloomberg that the final figure would likely be “significantly lower”, but gave no new number. The skimmer was on the […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "X": 3,
-        "Figure": 1
-      },
-      "hardwareCounts": {
-        "app": 1
-      },
-      "brandMatches": 4,
-      "hardwareMatches": 1,
-      "score": 33.99175743055555
-    },
-    {
-      "title": "Otter CEO expects always-on AI at work while his firm faces a privacy suit",
-      "link": "https://thenextweb.com/news/otter-ceo-sam-liang-always-on-ai-work-recording-privacy-lawsuit",
-      "date": "Mon, 28 Dec 2026 14:45:48 +0000",
-      "description": "The AI assistant that you use at work will one day listen all the time and record what you say, according to Sam Liang, chief executive of Otter.ai. Your boss could then search those recordings, Fortune wrote on Monday, after interviewing him at Web Summit in Lisbon. Liang runs one of the best-known AI notetakers, […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "EA": 1,
-        "X": 3
-      },
-      "hardwareCounts": {
-        "AI": 4,
-        "OS": 2
-      },
-      "brandMatches": 4,
-      "hardwareMatches": 6,
-      "score": 48.98850125771605
-    },
-    {
-      "title": "India’s regulators meet after 9 banks report cyber incidents in 2 weeks",
-      "link": "https://thenextweb.com/news/indian-banks-cyber-incidents-regulators-meet-axis-saraswat",
-      "date": "Mon, 28 Dec 2026 14:39:05 +0000",
-      "description": "India’s government met regulators and cybersecurity agencies on Monday, after nine Indian banks reported cyber incidents in two weeks. The count comes from the business group Assocham and starts on 14 December, ThePrint reported. “The price, of course, we pay is eternal vigilance,” said S. Krishnan, the top civil servant at India’s IT ministry. The […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "X": 1
-      },
-      "hardwareCounts": {
-        "SoC": 1,
-        "AI": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 2,
-      "score": 21.986946473765432
-    },
-    {
-      "title": "AI scribes linked to higher billing as some US patients get surprise bills",
-      "link": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
-      "date": "Mon, 28 Dec 2026 14:25:29 +0000",
-      "description": "A woman in the US went for her free annual check-up in February and told her doctor that she was trying to have a baby. Weeks later, she got a bill for more than $700. Her insurance statement listed a prenatal blood test, but she was not pregnant and nobody had taken her blood. The […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 1
-      },
-      "brandMatches": 1,
-      "hardwareMatches": 1,
-      "score": 18.98379832175926
-    },
-    {
-      "title": "Airbus plans to cut 100+ SAP systems to about 30, The Register reports",
-      "link": "https://thenextweb.com/news/airbus-sap-systems-sovereign-cloud-10-years",
-      "date": "Mon, 28 Dec 2026 13:59:29 +0000",
-      "description": "Airbus runs more than 100 separate SAP systems to manage work such as finance, manufacturing, and human resources (HR). It wants to cut them to about 30 applications and move them to a European cloud that SAP will run. The job started in July and will take ten years, The Register reported, quoting Airbus’s digital […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "EA": 2,
-        "SAP": 3,
-        "X": 1
-      },
-      "hardwareCounts": {
-        "AI": 3,
-        "cloud": 1,
-        "app": 1,
-        "application": 1
-      },
-      "brandMatches": 6,
-      "hardwareMatches": 6,
-      "score": 58.977779803240736
-    },
-    {
-      "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
-      "link": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
-      "date": "Mon, 28 Dec 2026 13:52:14 +0000",
-      "description": "Tencent bought almost 2.17 billion yuan ($322M) of AI chips and services from Enflame, a Chinese chipmaker that it part-owns, in the first 11 months of 2026. That was 86% of Enflame’s sales of products and services, according to a company filing in Shanghai. Enflame expects Tencent to buy more in 2027, the South China […] This story continues at The Next Web",
-      "source": "The Next Web",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Tencent": 3,
+        "EA": 5,
         "X": 2
       },
       "hardwareCounts": {
-        "chip": 3,
-        "AI": 3,
-        "OS": 1
+        "app": 1,
+        "EV": 1
       },
-      "brandMatches": 5,
-      "hardwareMatches": 7,
-      "score": 56.9761015625
+      "brandMatches": 7,
+      "hardwareMatches": 2,
+      "score": 51.99911444058642
     },
     {
-      "title": "China’s army wants war robots, but mostly ones that people control",
-      "link": "https://thenextweb.com/news/china-army-military-robots-human-controlled-robot-dogs",
-      "date": "Mon, 28 Dec 2026 13:44:02 +0000",
-      "description": "China’s army wants robots for almost every part of a war: dogs that carry rocket launchers, machines that destroy targets underwater, and one day humanoid soldiers. The Wall Street Journal reported on Sunday that China has an edge over the US in this race, helped by its huge robot industry. But the army’s own requests […] This story continues at The Next Web",
+      "title": "Fresh Polymarket accounts reportedly bet on Cuba strikes hours in advance",
+      "link": "https://thenextweb.com/news/polymarket-cuba-strikes-insider-trading",
+      "date": "Tue, 29 Dec 2026 14:20:43 +0000",
+      "description": "Dozens of freshly made Polymarket accounts bet that the US would strike Cuba shortly before the missiles flew on Monday, NPR reports. Research firm BetInt counted at least 61 accounts that were created in the days before the attack and then almost exclusively backed it happening. One user, nuttyosprey0105, put $5,000 on a strike by […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "ARM": 3,
+        "EA": 3,
+        "X": 2
+      },
+      "hardwareCounts": {
+        "OS": 2,
+        "app": 1
+      },
+      "brandMatches": 5,
+      "hardwareMatches": 3,
+      "score": 44.997150706018516
+    },
+    {
+      "title": "3 Singapore data breaches emerge in one day, one exposing 494,000 people",
+      "link": "https://thenextweb.com/news/singapore-data-breaches-singapore-pools-endowus-ihh",
+      "date": "Tue, 29 Dec 2026 14:16:41 +0000",
+      "description": "Three organisations in Singapore disclosed data breaches on Tuesday: the national lottery operator, an online investment platform, and the country’s largest private hospital group. The biggest exposed the personal data of about 494,000 people. That one hit Singapore Pools, the only legal betting operator in the country. Someone got into the system it uses to […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 2,
+        "X": 3
+      },
+      "hardwareCounts": {
+        "OS": 4,
+        "platform": 1
+      },
+      "brandMatches": 5,
+      "hardwareMatches": 5,
+      "score": 50.99621706404321
+    },
+    {
+      "title": "PlayStation tells players months later that it can train AI on their data",
+      "link": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+      "date": "Tue, 29 Dec 2026 13:53:11 +0000",
+      "description": "Sony has been emailing PlayStation users about a new privacy policy that lets it train AI on their personal data. The emails arrived around Christmas. The policy took effect on 29 September, almost three months earlier. The policy lists seven privacy choices for players. None of them covers AI training. Inven Global, a gaming news […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "Sony": 1,
+        "EA": 1,
         "X": 1
       },
       "hardwareCounts": {
-        "Mac": 1,
-        "OS": 2,
-        "Edge": 1,
+        "PlayStation": 2,
+        "AI": 8,
+        "training": 1,
+        "OS": 1,
         "EV": 1
       },
-      "brandMatches": 4,
-      "hardwareMatches": 5,
-      "score": 45.97420341435185
+      "brandMatches": 3,
+      "hardwareMatches": 13,
+      "score": 64.99077724537037
     },
     {
-      "title": "ByteDance’s PineDrama hits 144M downloads in a year, Sensor Tower estimates",
-      "link": "https://thenextweb.com/news/bytedance-pinedrama-microdramas-144-million-downloads",
-      "date": "Mon, 28 Dec 2026 13:32:07 +0000",
-      "description": "ByteDance, the company behind TikTok, has another hit app. PineDrama, launched in January, has reached 144 million downloads worldwide and 50 million monthly users, Sensor Tower estimates. The Information reported the figures on Monday. PineDrama shows microdramas: series made for phones, with episodes that last a few minutes and usually end on a cliffhanger. In […] This story continues at The Next Web",
+      "title": "North Korea stole a record $6.9bn in crypto this year, Seoul says",
+      "link": "https://thenextweb.com/news/north-korea-record-crypto-theft-nis-report",
+      "date": "Tue, 29 Dec 2026 13:31:52 +0000",
+      "description": "North Korean hackers stole virtual assets worth 9.3 trillion won ($6.95bn) from companies abroad this year, the most ever recorded, South Korea’s National Intelligence Service said today in a report covered by Reuters. The haul includes October’s raid on Binance, in which hackers took more than $6bn from the exchange and which the FBI has […] This story continues at The Next Web",
       "source": "The Next Web",
       "sourceWeight": 1,
       "brandCounts": {
-        "ByteDance": 2,
-        "TikTok": 1,
-        "EA": 2,
-        "X": 1,
-        "Figure": 1
+        "Intel": 1,
+        "EA": 5,
+        "X": 2
       },
       "hardwareCounts": {
-        "RAM": 4,
-        "sensor": 2,
-        "app": 1
+        "AI": 2,
+        "OS": 1,
+        "EV": 1
       },
-      "brandMatches": 7,
-      "hardwareMatches": 7,
-      "score": 66.97144492669753
+      "brandMatches": 8,
+      "hardwareMatches": 4,
+      "score": 62.98584283179012
+    },
+    {
+      "title": "Hacker breached Citrix’s cloud using a flaw CISA flagged 36 days earlier",
+      "link": "https://thenextweb.com/news/citrix-endpoint-management-cloud-breach-credentials",
+      "date": "Tue, 29 Dec 2026 13:28:05 +0000",
+      "description": "Citrix has confirmed that an attacker broke into its Endpoint Management cloud service on Christmas Eve and copied customer data. The stolen data can include login credentials, access tokens, and API keys. Companies use the service to manage the phones and computers of their staff. The attacker got in through a known flaw, Citrix said […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 2,
+        "X": 4
+      },
+      "hardwareCounts": {
+        "AI": 1,
+        "cloud": 2,
+        "API": 1,
+        "EV": 1
+      },
+      "brandMatches": 6,
+      "hardwareMatches": 5,
+      "score": 55.984967060185184
+    },
+    {
+      "title": "US regulator widens Tesla door handle probe to 3.7 million vehicles",
+      "link": "https://thenextweb.com/news/us-regulator-widens-tesla-door-handle-probe-to-3-7-million-vehicles",
+      "date": "Tue, 29 Dec 2026 13:23:13 +0000",
+      "description": "The US road safety regulator has stepped up its investigation into Tesla door handles that can trap people inside, widening it to an estimated 3.7 million vehicles. The move upgrades a preliminary check into a deeper engineering analysis, the stage that can end with a recall demand. The probe adds to a thick file of US […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "Tesla": 2,
+        "X": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 3,
+      "hardwareMatches": 0,
+      "score": 25.98384051697531
+    },
+    {
+      "title": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+      "link": "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000",
+      "date": "Tue, 29 Dec 2026 13:11:44 +0000",
+      "description": "AI is devouring jobs in “significant swathes” of the UK labour market, the head of recruitment company Reed said on Tuesday. James Reed told the BBC’s Today programme that entry-level work was hit first. His own website shows the change. The company advertised 40,000 graduate jobs this year, down from 180,000 four years ago, the […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 3,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "RAM": 1,
+        "AI": 3,
+        "OS": 1,
+        "EV": 3
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 8,
+      "score": 54.98118233796296
+    },
+    {
+      "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+      "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+      "date": "Tue, 29 Dec 2026 13:10:43 +0000",
+      "description": "Seven current and former researchers at OpenAI, Anthropic, and Meta have told a US court, under oath, that the companies lowered safety standards to get products out of the door. The declarations, reported by Reuters, back a lawsuit from four states that want advanced AI releases paused until an independent review proves them safe. The […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "Meta": 1,
+        "EA": 3,
+        "OpenAI": 2,
+        "Anthropic": 2,
+        "AWS": 1,
+        "X": 1
+      },
+      "hardwareCounts": {
+        "AI": 3,
+        "EV": 2
+      },
+      "brandMatches": 10,
+      "hardwareMatches": 5,
+      "score": 75.98094699845679
+    },
+    {
+      "title": "TIM reportedly drops board review of Italy’s EU AI gigafactory bid",
+      "link": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
+      "date": "Tue, 29 Dec 2026 13:00:57 +0000",
+      "description": "Telecom Italia has dropped the board meeting it had planned for Tuesday to discuss hosting one of the EU’s AI gigafactories, Reuters reported, citing two people familiar with the matter. The board had been expected to clear the Italian proposal at that meeting, a day before Wednesday’s deadline for bids. Dropping it is a further […] This story continues at The Next Web",
+      "source": "The Next Web",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "EA": 2,
+        "X": 2
+      },
+      "hardwareCounts": {
+        "Matter": 1,
+        "AI": 2,
+        "OS": 2,
+        "EV": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 6,
+      "score": 48.978686195987656
     }
   ]
 }
